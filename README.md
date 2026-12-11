@@ -8,7 +8,7 @@ Raft-based replicated key-value store). I care about the parts that make them ho
 tests against real infrastructure, measured quality, cost control and observability. I also
 contribute fixes to open-source Java projects such as Apache Camel, Apache Pulsar, Apache ShardingSphere, OpenTelemetry, Apache SkyWalking, Spring AI and Keycloak.
 
-`CGPA 9.2 / 10` · `1st Place, NitroStack Hackathon` · `23 upstream PRs merged` · `170+ LeetCode`
+`CGPA 9.2 / 10` · `1st Place, NitroStack Hackathon` · `23 upstream PRs merged` · `190+ LeetCode`
 
 ---
 
