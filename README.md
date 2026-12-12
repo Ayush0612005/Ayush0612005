@@ -1,52 +1,52 @@
 <h1 align="center">Ayush Kulshreshtha</h1>
 
 <p align="center">
-  <b>Java backend engineer · Distributed systems · Open-source contributor to Apache Camel and Apache Pulsar</b><br>
-  B.Tech Computer Science and Engineering, SRM Institute of Science and Technology · 2025–2029 · CGPA 9.2 / 10
+  <b>Backend engineer in Java &nbsp;·&nbsp; Distributed systems &nbsp;·&nbsp; Apache Camel and Apache Pulsar contributor</b><br>
+  <sub>B.Tech CSE, SRM Institute of Science and Technology (2025–2029) &nbsp;·&nbsp; CGPA 9.2 / 10</sub>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ayush-kulshreshtha-dev"><img src="https://img.shields.io/badge/LinkedIn-ayush--kulshreshtha--dev-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:ayushkulshreshtha37@gmail.com"><img src="https://img.shields.io/badge/Email-ayushkulshreshtha37%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+-user%3AAyush0612005&type=pullrequests"><img src="https://img.shields.io/badge/Merged_upstream_PRs-26-2ea44f?style=flat-square&logo=github" alt="26 merged upstream pull requests"></a>
+  <a href="https://www.linkedin.com/in/ayush-kulshreshtha-dev"><img src="https://img.shields.io/badge/LinkedIn-ayush--kulshreshtha--dev-000000?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:ayushkulshreshtha37@gmail.com"><img src="https://img.shields.io/badge/Email-ayushkulshreshtha37%40gmail.com-000000?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+-user%3AAyush0612005&type=pullrequests"><img src="https://img.shields.io/badge/Upstream_PRs-26_merged-000000?style=flat-square&logo=github&logoColor=white" alt="26 merged upstream pull requests"></a>
 </p>
 
 <table align="center">
   <tr>
     <td align="center"><b>26</b><br><sub>merged upstream PRs</sub></td>
     <td align="center"><b>15</b><br><sub>in Apache Camel</sub></td>
-    <td align="center"><b>8</b><br><sub>open-source projects</sub></td>
-    <td align="center"><b>PIP-503</b><br><sub>Apache Pulsar design proposal</sub></td>
+    <td align="center"><b>8</b><br><sub>upstream projects</sub></td>
+    <td align="center"><b>PIP-503</b><br><sub>Apache Pulsar proposal</sub></td>
     <td align="center"><b>1st place</b><br><sub>NitroStack Hackathon</sub></td>
   </tr>
 </table>
 
-I build backend systems in Java and Spring Boot: multi-tenant SaaS, event-driven pipelines on Kafka, retrieval-augmented
-services around LLMs, and distributed systems from first principles, such as a Raft-based replicated key-value store.
-I care about what makes them hold up in production: tests against real infrastructure, measured quality, cost control
-and observability. Upstream, I fix bugs and add features in Apache Camel, Apache Pulsar, OpenTelemetry, Spring AI,
-Keycloak and other Java projects used in production.
+I build backend systems in Java and Spring Boot, and I care about what makes them hold up in production:
+tests against real infrastructure, measured results, cost control and observability.
+
+- **Upstream:** bug fixes, performance work and features in Apache Camel, Apache Pulsar, OpenTelemetry, Spring AI and Keycloak
+- **Own work:** a Raft-based replicated key-value store written from scratch, a RAG service for Java codebases, and a multi-tenant SaaS on Kafka
 
 ---
 
 ## Open source
 
-**26 merged pull requests in 8 projects**, most of them at the Apache Software Foundation. Every change ships with tests,
-and with an upgrade-guide entry when it changes behaviour.
+**26 merged pull requests across 8 projects**, most of them at the Apache Software Foundation. Every change ships
+with tests, and with an upgrade-guide entry when it changes behaviour.
 
 | Project | Merged | Highlights |
 |---|:---:|---|
-| [Apache Camel](https://github.com/apache/camel) | [15](https://github.com/apache/camel/pulls?q=is%3Apr+author%3AAyush0612005+is%3Amerged) | Fixed a quadratic slowdown in route management; TLS host name verification; a MongoDB key-value repository; Pulsar 5 client |
-| [Apache Pulsar Connectors](https://github.com/apache/pulsar-connectors) | [5](https://github.com/apache/pulsar-connectors/pulls?q=is%3Apr+author%3AAyush0612005+is%3Amerged) | Debezium 3.7.1 upgrade; JDBC sink batch-failure handling; Redis sink tests on Testcontainers |
-| [OpenTelemetry Java Instrumentation](https://github.com/open-telemetry/opentelemetry-java-instrumentation) | [1](https://github.com/open-telemetry/opentelemetry-java-instrumentation/pull/20442) | `getSpanContext()` on bridged spans from ~135 ns to 1 ns |
-| [Spring AI](https://github.com/spring-projects/spring-ai) | [1](https://github.com/spring-projects/spring-ai/pull/7350) | Bulk upserts for the MongoDB Atlas vector store, 15–22× faster |
-| [Apache SkyWalking Java agent](https://github.com/apache/skywalking-java) | [1](https://github.com/apache/skywalking-java/pull/832) | HttpClient 5.x plugin no longer stops the caller's active span; ships in agent 9.8.0 |
+| [Apache Camel](https://github.com/apache/camel) | [15](https://github.com/apache/camel/pulls?q=is%3Apr+author%3AAyush0612005+is%3Amerged) | Fixed a quadratic slowdown in route management · TLS host name verification · MongoDB key-value repository · Pulsar 5 client |
+| [Apache Pulsar Connectors](https://github.com/apache/pulsar-connectors) | [5](https://github.com/apache/pulsar-connectors/pulls?q=is%3Apr+author%3AAyush0612005+is%3Amerged) | Debezium 3.7.1 upgrade · JDBC sink batch-failure handling · Redis sink tests on Testcontainers |
+| [OpenTelemetry Java Instrumentation](https://github.com/open-telemetry/opentelemetry-java-instrumentation) | [1](https://github.com/open-telemetry/opentelemetry-java-instrumentation/pull/20442) | `getSpanContext()` on bridged spans: **~135 ns → 1 ns** |
+| [Spring AI](https://github.com/spring-projects/spring-ai) | [1](https://github.com/spring-projects/spring-ai/pull/7350) | Bulk upserts for the MongoDB Atlas vector store, **15–22× faster** |
+| [Apache SkyWalking Java agent](https://github.com/apache/skywalking-java) | [1](https://github.com/apache/skywalking-java/pull/832) | HttpClient 5.x plugin no longer stops the caller's active span (agent 9.8.0) |
 | [Keycloak](https://github.com/keycloak/keycloak) | [1](https://github.com/keycloak/keycloak/pull/53517) | Fixed HTTP 500 on permissions that use a time-based policy |
 | [Apache ShardingSphere](https://github.com/apache/shardingsphere) | [1](https://github.com/apache/shardingsphere/pull/40494) | Firebird proxy reads string literals in alternative quotes |
 | [Spring Lens](https://github.com/sdlc-pro/spring-lens) | [1](https://github.com/sdlc-pro/spring-lens/pull/312) | Bean proxy details in the Bean Explorer |
 
-**Design work:** [PIP-503](https://github.com/apache/pulsar/pull/27647), topic-scoped subscription permissions for
-Apache Pulsar, approved by maintainers and in the vote. **In review:** [Eclipse Vert.x #6531](https://github.com/eclipse-vertx/vert.x/pull/6531).
+**Design:** [PIP-503](https://github.com/apache/pulsar/pull/27647), topic-scoped subscription permissions for Apache Pulsar,
+approved by maintainers and in the vote. &nbsp;**In review:** [Eclipse Vert.x #6531](https://github.com/eclipse-vertx/vert.x/pull/6531).
 
 <details>
 <summary><b>Apache Camel: all 15 pull requests</b></summary>
@@ -90,48 +90,48 @@ Apache Pulsar, approved by maintainers and in the vote. **In review:** [Eclipse 
 
 ## Featured projects
 
-### [RepoMind](https://github.com/Ayush0612005/repomind): codebase intelligence for Java repositories
+### [RepoMind](https://github.com/Ayush0612005/repomind) — codebase intelligence for Java repositories
 
 **[Try the demo](https://ayush0612005.github.io/repomind/)** · [Source](https://github.com/Ayush0612005/repomind)
 
 <a href="https://ayush0612005.github.io/repomind/"><img src="https://raw.githubusercontent.com/Ayush0612005/repomind/main/docs/images/demo.gif" alt="RepoMind: asking a question with cited answers, searching code, exploring a class, and the Grafana dashboard" width="720"></a>
 
-Ask a GitHub Java repository questions and get answers that cite the exact lines. RepoMind also
-reviews pull requests from GitHub webhooks and serves AI coding agents as an **MCP server**.
+Ask questions about any GitHub Java repository and get answers that cite the exact lines. RepoMind also reviews
+pull requests from GitHub webhooks and serves AI coding agents as an **MCP server**.
 
 - **Indexing:** Kafka ingestion with idempotent workers; JavaParser splits code into class outlines and per-method chunks
 - **Hybrid retrieval:** pgvector similarity + Postgres full-text search, fused with reciprocal rank fusion
 - **Cost and resilience:** two-tier answer cache (Redis + pgvector semantic), per-client rate limits and token budgets in Redis, Claude → Ollama failover behind circuit breakers
-- **Measured:** a 40-question labelled eval gates CI; hybrid search finds the right code in the top 5 for **90%** of questions (keyword-only: 75%)
+- **Measured:** a 40-question labelled eval gates CI; hybrid search puts the right code in the top 5 for **90%** of questions (keyword-only: 75%)
 - **Operated:** Prometheus metrics, a 30-panel Grafana dashboard, a production Compose stack behind Caddy
 
 `Java 25` `Spring Boot 4` `Spring AI` `PostgreSQL + pgvector` `Kafka` `Redis` `Resilience4j` `Testcontainers`
 
-### [RaftKV](https://github.com/Ayush0612005/raftkv): a replicated key-value store on Raft, from scratch
+### [RaftKV](https://github.com/Ayush0612005/raftkv) — a replicated key-value store on Raft, from scratch
 
 **[Source, design reports and benchmarks](https://github.com/Ayush0612005/raftkv)**
 
 <a href="https://github.com/Ayush0612005/raftkv#results"><img src="https://raw.githubusercontent.com/Ayush0612005/raftkv/main/docs/bench/throughput.svg" alt="RaftKV write throughput vs concurrent clients for 3-node and 5-node clusters" width="720"></a>
 
-A fault-tolerant key-value store built on the Raft consensus algorithm in plain Java (no framework): the same
-problems etcd and Kafka's KRaft solve internally. Every phase has a written design report and a test gate.
+A fault-tolerant key-value store on the Raft consensus algorithm in plain Java, no framework: the same problem
+etcd and Kafka's KRaft solve internally. Every phase has a written design report and a test gate.
 
-- **Consensus:** leader election, log replication with accelerated backtracking, the commit rule from §5.4.2, snapshots and InstallSnapshot
+- **Consensus:** leader election, log replication with accelerated backtracking, the §5.4.2 commit rule, snapshots and InstallSnapshot
 - **Own storage engine:** append-only write-ahead log with CRC32C records, group-commit fsync and torn-write recovery; atomic snapshot files
-- **Exactly-once and linearizable:** every operation goes through the log; a per-client dedup table (kept in snapshots) makes retries safe
+- **Linearizable, exactly-once:** every operation goes through the log; a per-client dedup table (kept in snapshots) makes retries safe
 - **Tested against failure:** a simulated network that drops, delays, reorders and partitions messages and crashes nodes; a linearizability checker; CI kills and partitions a live Docker cluster
-- **Measured:** up to **16K writes/s** on 3 nodes with fsync; group commit scales throughput ~40x from 1 to 128 clients
+- **Measured:** up to **16K writes/s** on 3 nodes with fsync; group commit scales throughput ~40× from 1 to 128 clients
 
 `Java 25` `gRPC` `Protocol Buffers` `Virtual threads` `Docker Compose` `JUnit 5` `JMH` `GitHub Actions`
 
-### [ClubHub](https://github.com/Ayush0612005/clubhub-api): multi-tenant SaaS for college clubs
+### [ClubHub](https://github.com/Ayush0612005/clubhub-api) — multi-tenant SaaS for college clubs
 
 **[Try the live demo](https://clubhub-mocha.vercel.app)** (one click, no sign-up) · [Source](https://github.com/Ayush0612005/clubhub-api)
 
 <a href="https://clubhub-mocha.vercel.app"><img src="https://raw.githubusercontent.com/Ayush0612005/clubhub-api/main/docs/screenshots/pipeline.png" alt="ClubHub recruitment pipeline" width="720"></a>
 
-Recruitment pipelines, events with signed QR tickets, verifiable PDF certificates and live
-notifications for college clubs, plus a public directory of the 75 clubs at SRM KTR.
+Recruitment pipelines, events with signed QR tickets, verifiable PDF certificates and live notifications for
+college clubs, plus a public directory of the 75 clubs at SRM KTR.
 
 - **Tenant isolation in the database:** a PostgreSQL schema per club, selected from a signed JWT claim, with membership re-checked on every request
 - **Auth:** 15-minute JWTs and rotating refresh tokens; replaying an old one revokes the whole login
@@ -141,7 +141,9 @@ notifications for college clubs, plus a public directory of the 75 clubs at SRM 
 
 `Java 25` `Spring Boot 4` `PostgreSQL` `Kafka` `Redis` `WebSocket` `React 19` `TypeScript`
 
-### Earlier projects
+<details>
+<summary><b>Earlier projects</b></summary>
+<br>
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -149,6 +151,8 @@ notifications for college clubs, plus a public directory of the 75 clubs at SRM 
 | [Expense Tracker](https://github.com/Ayush0612005/expense_tracker) | REST API with Redis caching and Kafka event-driven auditing | Spring Boot, MySQL, Redis, Kafka, JWT |
 | [URL Shortener](https://github.com/Ayush0612005/url-shortener-springboot) | Short links with Redis cache-aside redirects and click analytics | Spring Boot, MySQL, Redis, JWT, JUnit |
 | [Library Management System](https://github.com/Ayush0612005/library-management-system-springboot) | Books, users and issue/return workflows behind Spring Security | Spring Boot, Spring Data JPA, MySQL, JWT |
+
+</details>
 
 ---
 
@@ -165,21 +169,18 @@ notifications for college clubs, plus a public directory of the 75 clubs at SRM 
 
 ---
 
-## Achievements
+## Recognition
 
 - **1st place, NitroStack Hackathon**
-- Smart India Hackathon 2026 (Smart Automation); Samsung PRISM GenAI Hackathon 2026 (Agentic Code Intelligence track)
-- **190+ LeetCode problems** in Java
+- Smart India Hackathon 2026 (Smart Automation) · Samsung PRISM GenAI Hackathon 2026 (Agentic Code Intelligence track)
 - Member, AWS Student Builder Group (Cloud & DevOps), SRM KTR
 
-## Currently exploring
-
-System design · Consensus and storage engines · Evaluating RAG systems · AWS
+**Currently exploring:** system design · consensus and storage engines · evaluating RAG systems · AWS
 
 ---
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ayush-kulshreshtha-dev">LinkedIn</a> ·
-  <a href="mailto:ayushkulshreshtha37@gmail.com">Email</a> ·
-  Open to backend and distributed-systems internships
+  <b>Open to backend and distributed-systems internships.</b><br>
+  <a href="https://www.linkedin.com/in/ayush-kulshreshtha-dev">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:ayushkulshreshtha37@gmail.com">ayushkulshreshtha37@gmail.com</a>
 </p>
