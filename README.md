@@ -1,14 +1,90 @@
-# Ayush Kulshreshtha
+<h1 align="center">Ayush Kulshreshtha</h1>
 
-**Java backend developer · B.Tech Computer Science at SRMIST**
+<p align="center">
+  <b>Java backend engineer · Distributed systems · Open-source contributor to Apache Camel and Apache Pulsar</b><br>
+  B.Tech Computer Science and Engineering, SRM Institute of Science and Technology · 2025–2029 · CGPA 9.2 / 10
+</p>
 
-I build backend systems with Java and Spring Boot: multi-tenant SaaS, event-driven pipelines with
-Kafka, retrieval-augmented services around LLMs, and distributed systems from first principles (a
-Raft-based replicated key-value store). I care about the parts that make them hold up:
-tests against real infrastructure, measured quality, cost control and observability. I also
-contribute fixes to open-source Java projects such as Apache Camel, Apache Pulsar, Apache ShardingSphere, OpenTelemetry, Apache SkyWalking, Spring AI and Keycloak.
+<p align="center">
+  <a href="https://www.linkedin.com/in/ayush-kulshreshtha-dev"><img src="https://img.shields.io/badge/LinkedIn-ayush--kulshreshtha--dev-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:ayushkulshreshtha37@gmail.com"><img src="https://img.shields.io/badge/Email-ayushkulshreshtha37%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+-user%3AAyush0612005&type=pullrequests"><img src="https://img.shields.io/badge/Merged_upstream_PRs-26-2ea44f?style=flat-square&logo=github" alt="26 merged upstream pull requests"></a>
+</p>
 
-`CGPA 9.2 / 10` · `1st Place, NitroStack Hackathon` · `26 upstream PRs merged` · `190+ LeetCode`
+<table align="center">
+  <tr>
+    <td align="center"><b>26</b><br><sub>merged upstream PRs</sub></td>
+    <td align="center"><b>15</b><br><sub>in Apache Camel</sub></td>
+    <td align="center"><b>8</b><br><sub>open-source projects</sub></td>
+    <td align="center"><b>PIP-503</b><br><sub>Apache Pulsar design proposal</sub></td>
+    <td align="center"><b>1st place</b><br><sub>NitroStack Hackathon</sub></td>
+  </tr>
+</table>
+
+I build backend systems in Java and Spring Boot: multi-tenant SaaS, event-driven pipelines on Kafka, retrieval-augmented
+services around LLMs, and distributed systems from first principles, such as a Raft-based replicated key-value store.
+I care about what makes them hold up in production: tests against real infrastructure, measured quality, cost control
+and observability. Upstream, I fix bugs and add features in Apache Camel, Apache Pulsar, OpenTelemetry, Spring AI,
+Keycloak and other Java projects used in production.
+
+---
+
+## Open source
+
+**26 merged pull requests in 8 projects**, most of them at the Apache Software Foundation. Every change ships with tests,
+and with an upgrade-guide entry when it changes behaviour.
+
+| Project | Merged | Highlights |
+|---|:---:|---|
+| [Apache Camel](https://github.com/apache/camel) | [15](https://github.com/apache/camel/pulls?q=is%3Apr+author%3AAyush0612005+is%3Amerged) | Fixed a quadratic slowdown in route management; TLS host name verification; a MongoDB key-value repository; Pulsar 5 client |
+| [Apache Pulsar Connectors](https://github.com/apache/pulsar-connectors) | [5](https://github.com/apache/pulsar-connectors/pulls?q=is%3Apr+author%3AAyush0612005+is%3Amerged) | Debezium 3.7.1 upgrade; JDBC sink batch-failure handling; Redis sink tests on Testcontainers |
+| [OpenTelemetry Java Instrumentation](https://github.com/open-telemetry/opentelemetry-java-instrumentation) | [1](https://github.com/open-telemetry/opentelemetry-java-instrumentation/pull/20442) | `getSpanContext()` on bridged spans from ~135 ns to 1 ns |
+| [Spring AI](https://github.com/spring-projects/spring-ai) | [1](https://github.com/spring-projects/spring-ai/pull/7350) | Bulk upserts for the MongoDB Atlas vector store, 15–22× faster |
+| [Apache SkyWalking Java agent](https://github.com/apache/skywalking-java) | [1](https://github.com/apache/skywalking-java/pull/832) | HttpClient 5.x plugin no longer stops the caller's active span; ships in agent 9.8.0 |
+| [Keycloak](https://github.com/keycloak/keycloak) | [1](https://github.com/keycloak/keycloak/pull/53517) | Fixed HTTP 500 on permissions that use a time-based policy |
+| [Apache ShardingSphere](https://github.com/apache/shardingsphere) | [1](https://github.com/apache/shardingsphere/pull/40494) | Firebird proxy reads string literals in alternative quotes |
+| [Spring Lens](https://github.com/sdlc-pro/spring-lens) | [1](https://github.com/sdlc-pro/spring-lens/pull/312) | Bean proxy details in the Bean Explorer |
+
+**Design work:** [PIP-503](https://github.com/apache/pulsar/pull/27647), topic-scoped subscription permissions for
+Apache Pulsar, approved by maintainers and in the vote. **In review:** [Eclipse Vert.x #6531](https://github.com/eclipse-vertx/vert.x/pull/6531).
+
+<details>
+<summary><b>Apache Camel: all 15 pull requests</b></summary>
+<br>
+
+| PR | Issue | What changed | Release |
+|---|---|---|---|
+| [#30255](https://github.com/apache/camel/pull/30255) | [CAMEL-26893](https://issues.apache.org/jira/browse/CAMEL-26893) | Adding routes with explicit ids no longer slows down quadratically | 4.24.0 |
+| [#30276](https://github.com/apache/camel/pull/30276) | [CAMEL-27094](https://issues.apache.org/jira/browse/CAMEL-27094) | `removeAllRoutes()` made linear with reference-counted endpoints | 4.24.0 |
+| [#30509](https://github.com/apache/camel/pull/30509) | [CAMEL-27235](https://issues.apache.org/jira/browse/CAMEL-27235) | A form field without `=` no longer fails with HTTP 500; RFC 9110 header-name checks | 4.24.0 |
+| [#30514](https://github.com/apache/camel/pull/30514) | [CAMEL-27194](https://issues.apache.org/jira/browse/CAMEL-27194) | MongoDB update and aggregate read `byte[]` JSON bodies: a 2-stage pipeline had become 39 | 4.24.0 |
+| [#30916](https://github.com/apache/camel/pull/30916) | [CAMEL-27310](https://issues.apache.org/jira/browse/CAMEL-27310) | camel-undertow and camel-vertx-http skip invalid HTTP header names | 4.24.0 |
+| [#30917](https://github.com/apache/camel/pull/30917) | [CAMEL-27327](https://issues.apache.org/jira/browse/CAMEL-27327) | MongoDB reads list bodies from streams, stream caches and files | 4.24.0 |
+| [#31040](https://github.com/apache/camel/pull/31040) | [CAMEL-27702](https://issues.apache.org/jira/browse/CAMEL-27702) | camel-ssh timeouts take effect; clear errors instead of NullPointerExceptions | 4.24.0 |
+| [#31066](https://github.com/apache/camel/pull/31066) | [CAMEL-25650](https://issues.apache.org/jira/browse/CAMEL-25650) | TLS host name verification for SSL client parameters | 4.25.0 |
+| [#31220](https://github.com/apache/camel/pull/31220) | [CAMEL-28012](https://issues.apache.org/jira/browse/CAMEL-28012) | The same setting in Camel Main and Spring XML | 4.25.0 |
+| [#31221](https://github.com/apache/camel/pull/31221) | [CAMEL-28013](https://issues.apache.org/jira/browse/CAMEL-28013) | The same setting for the Netty and Netty HTTP clients | 4.25.0 |
+| [#31340](https://github.com/apache/camel/pull/31340) | [CAMEL-27937](https://issues.apache.org/jira/browse/CAMEL-27937) | Five MongoDB fixes, such as a tailable consumer that re-read the whole collection | 4.25.0 |
+| [#31341](https://github.com/apache/camel/pull/31341) | [CAMEL-27940](https://issues.apache.org/jira/browse/CAMEL-27940) | Four Pulsar fixes, such as a leaked `PulsarClient` and a wrong batch size | 4.25.0 |
+| [#31697](https://github.com/apache/camel/pull/31697) | [CAMEL-28273](https://issues.apache.org/jira/browse/CAMEL-28273) | Indexes of a dynamic MongoDB collection created once, not on every message | 4.25.0 |
+| [#31742](https://github.com/apache/camel/pull/31742) | [CAMEL-28283](https://issues.apache.org/jira/browse/CAMEL-28283) | Upgraded camel-pulsar to the Pulsar 5.0.1 client | 4.25.0 |
+| [#31745](https://github.com/apache/camel/pull/31745) | [CAMEL-28284](https://issues.apache.org/jira/browse/CAMEL-28284) | A MongoDB `KeyValueRepository` with entry expiry, for the State Store, Idempotent Consumer, Aggregator and Cache EIP | 4.25.0 |
+
+</details>
+
+<details>
+<summary><b>Apache Pulsar Connectors: all 5 pull requests</b></summary>
+<br>
+
+| PR | What changed |
+|---|---|
+| [#145](https://github.com/apache/pulsar-connectors/pull/145) | Regression tests proving the Redis sink keeps its socket options in cluster mode |
+| [#156](https://github.com/apache/pulsar-connectors/pull/156) | `RedisSinkTest` on Testcontainers, reading the written value back, with a password-protected case |
+| [#159](https://github.com/apache/pulsar-connectors/pull/159) | Upgraded the Debezium connectors from 3.4.3 to 3.7.1, fixing a Jersey 3 classpath clash |
+| [#160](https://github.com/apache/pulsar-connectors/pull/160) | JDBC sink: a partly failed batch under auto-commit acks only what the driver committed |
+| [#161](https://github.com/apache/pulsar-connectors/pull/161) | Git ignores the SQLite files the JDBC tests leave behind |
+
+</details>
 
 ---
 
@@ -76,69 +152,34 @@ notifications for college clubs, plus a public directory of the 75 clubs at SRM 
 
 ---
 
-## Open source
+## Tech stack
 
-| Project | Contribution | Status |
-|---|---|---|
-| [Apache Camel](https://github.com/apache/camel) | [#30255](https://github.com/apache/camel/pull/30255): fixed [CAMEL-26893](https://issues.apache.org/jira/browse/CAMEL-26893), where adding routes with explicit ids slowed down quadratically: removing a route walked the endpoints of every route even when nothing was removed. [#30276](https://github.com/apache/camel/pull/30276): fixed the follow-up suggested in review, [CAMEL-27094](https://issues.apache.org/jira/browse/CAMEL-27094), making `removeAllRoutes()` linear by gathering the endpoints in use once and reference-counting them, while staying correct when routes are added during the removal. [#30509](https://github.com/apache/camel/pull/30509): fixed [CAMEL-27235](https://issues.apache.org/jira/browse/CAMEL-27235), where an HTTP form field without `=` (such as `curl -d "some text"`) failed with a 500: the camel-http and camel-netty-http consumers now parse form bodies like the WHATWG URL-encoded parser, and consumers and producers skip header names that are not valid RFC 9110 tokens. [#30514](https://github.com/apache/camel/pull/30514): fixed [CAMEL-27194](https://issues.apache.org/jira/browse/CAMEL-27194), where camel-mongodb update, findOneAndUpdate and aggregate did not read a `byte[]` JSON body (as sent by Kafka or a file): an aggregate pipeline of 2 stages became 39, while keeping the parse error of a malformed body as the cause. [#30916](https://github.com/apache/camel/pull/30916): fixed [CAMEL-27310](https://issues.apache.org/jira/browse/CAMEL-27310), the follow-up from review: camel-undertow wrote a header whose name is not a valid HTTP token as it is, and the camel-vertx-http producer failed the exchange on one; both now skip such names. [#30917](https://github.com/apache/camel/pull/30917): fixed [CAMEL-27327](https://issues.apache.org/jira/browse/CAMEL-27327), the MongoDB follow-up: list bodies that arrive as a stream, a stream cache or a file (from Kafka, HTTP or a file consumer) are read as JSON text once, and a body that is not a JSON array fails with a clear error instead of a NullPointerException. [#31040](https://github.com/apache/camel/pull/31040): fixed [CAMEL-27702](https://issues.apache.org/jira/browse/CAMEL-27702) in camel-ssh: `channelOpenTimeout` and `idleTimeout` now take effect, a refused or timed-out channel, a missing key and a misconfigured endpoint fail with clear errors instead of NullPointerExceptions, without printing inline private keys. [#31066](https://github.com/apache/camel/pull/31066): fixed [CAMEL-25650](https://issues.apache.org/jira/browse/CAMEL-25650) by adding `endpointIdentificationAlgorithm` to `SSLContextClientParameters`, so a client can turn on host name verification (such as `HTTPS`) for its TLS sockets, with a real-handshake test that passes for `localhost` and fails for an IP address the certificate does not name. [#31220](https://github.com/apache/camel/pull/31220) and [#31221](https://github.com/apache/camel/pull/31221): the follow-ups from that review, [CAMEL-28012](https://issues.apache.org/jira/browse/CAMEL-28012) and [CAMEL-28013](https://issues.apache.org/jira/browse/CAMEL-28013), make the option configurable with `camel.ssl.endpointIdentificationAlgorithm` and in Spring XML, and apply it to the netty and netty-http clients, whose `SSLEngine` does not get it from the socket factory. [#31340](https://github.com/apache/camel/pull/31340): fixed five camel-mongodb problems ([CAMEL-27937](https://issues.apache.org/jira/browse/CAMEL-27937)), such as tailable consumers that silently re-read the whole collection and the producer overriding the write concern of the client. [#31341](https://github.com/apache/camel/pull/31341): fixed four camel-pulsar problems ([CAMEL-27940](https://issues.apache.org/jira/browse/CAMEL-27940)), such as a leaked `PulsarClient` and the wrong batch size being passed. [#31697](https://github.com/apache/camel/pull/31697): camel-mongodb creates the indexes of a dynamic collection once instead of on every message ([CAMEL-28273](https://issues.apache.org/jira/browse/CAMEL-28273)). [#31742](https://github.com/apache/camel/pull/31742): upgraded camel-pulsar to the Pulsar 5.0.1 client ([CAMEL-28283](https://issues.apache.org/jira/browse/CAMEL-28283)). [#31745](https://github.com/apache/camel/pull/31745): added a MongoDB `KeyValueRepository` with entry expiry, usable by the State Store component, the Idempotent Consumer, the Aggregator and the Cache EIP ([CAMEL-28284](https://issues.apache.org/jira/browse/CAMEL-28284)). The first seven ship in Camel 4.24.0, the last eight in 4.25.0. | ✅ Merged |
-| [OpenTelemetry Java Instrumentation](https://github.com/open-telemetry/opentelemetry-java-instrumentation) | [#20442](https://github.com/open-telemetry/opentelemetry-java-instrumentation/pull/20442): removes a redundant span-context conversion in the API bridge ([#20340](https://github.com/open-telemetry/opentelemetry-java-instrumentation/issues/20340)) by unwrapping bridged spans and lazily caching the immutable `SpanContext`. In an independent JMH benchmark, `getSpanContext()` on a bridged span went from ~135 ns to 1 ns and `Context.with(span)` became ~3x faster. | ✅ Merged |
-| [Apache SkyWalking Java agent](https://github.com/apache/skywalking-java) | [#832](https://github.com/apache/skywalking-java/pull/832): fixed [apache/skywalking#14097](https://github.com/apache/skywalking/issues/14097), where the HttpClient 5.x plugin could stop the caller's active span. Reworked the async exit-span lifecycle, enabled tracing for HttpClient 5.4+ and extended tests to 5.0–5.6. Ships in agent 9.8.0. | ✅ Merged |
-| [Spring AI](https://github.com/spring-projects/spring-ai) | [#7350](https://github.com/spring-projects/spring-ai/pull/7350): added opt-in bulk upserts to `MongoDBAtlasVectorStore` ([#7285](https://github.com/spring-projects/spring-ai/issues/7285)). Writes go as ordered bulk replacements in bounded batches, keeping per-document save semantics on failure; 15–22x faster for 2,000 documents on Atlas local. | ✅ Merged |
-| [Keycloak](https://github.com/keycloak/keycloak) | [#53517](https://github.com/keycloak/keycloak/pull/53517): fixed [#53456](https://github.com/keycloak/keycloak/issues/53456), where time-based policies saved from the Admin Console made every permission using them fail with HTTP 500. Blank repeat fields now count as unset, with regression tests. | ✅ Merged |
-| [Apache Pulsar Connectors](https://github.com/apache/pulsar-connectors) | [#145](https://github.com/apache/pulsar-connectors/pull/145): regression tests proving the Redis sink keeps its socket options in cluster mode, plus a small refactor that makes the client options testable ([#131](https://github.com/apache/pulsar-connectors/issues/131)). [#156](https://github.com/apache/pulsar-connectors/pull/156): moved `RedisSinkTest` from an embedded Redis binary to a Testcontainers image, made it read the written value back, and added a password-protected case ([#112](https://github.com/apache/pulsar-connectors/issues/112)). [#161](https://github.com/apache/pulsar-connectors/pull/161): made git ignore the SQLite database files the JDBC tests leave behind. [#160](https://github.com/apache/pulsar-connectors/pull/160): JDBC sink flush error handling: a partly failed batch under auto-commit acks only the items the driver is known to have committed. [#159](https://github.com/apache/pulsar-connectors/pull/159): upgraded the Debezium connectors from 3.4.3 to 3.7.1.Final, fixing a Jersey 3 classpath clash and keeping Debezium's dependency versions out of the other connectors. | ✅ Merged |
-| [Apache ShardingSphere](https://github.com/apache/shardingsphere) | [#40494](https://github.com/apache/shardingsphere/pull/40494): fixed [#40290](https://github.com/apache/shardingsphere/issues/40290), where the Firebird proxy rejected strings in alternative quotes such as `Q'{...}'`: the Firebird parser now reads them and normalizes them to ordinary string literals, keeping single and consecutive apostrophes intact through INSERT rewriting. | ✅ Merged |
-| [Spring Lens](https://github.com/sdlc-pro/spring-lens) | [#312](https://github.com/sdlc-pro/spring-lens/pull/312): added `BeanProxyInfoInspector`, surfacing Spring bean proxy details in the Bean Explorer. | ✅ Merged |
-
----
-
-## What I work with
-
-**Languages**  
-`Java` `Python` `C` `C++` `TypeScript` `SQL`
-
-**Backend**  
-`Spring Boot` `Spring Security` `Spring AI` `JPA / Hibernate` `REST APIs` `JWT` `WebSocket (STOMP)` `Flyway` `Resilience4j`
-
-**AI and retrieval**  
-`RAG` `pgvector` `Hybrid search` `Embeddings` `Ollama` `Claude API` `MCP`
-
-**Distributed systems**  
-`Raft consensus` `Write-ahead logging` `Snapshots` `gRPC` `Protocol Buffers` `Fault injection` `Linearizability testing`
-
-**Data and messaging**  
-`PostgreSQL` `MySQL` `MongoDB` `Redis` `Apache Kafka`
-
-**Testing, DevOps and cloud**  
-`JUnit 5` `Mockito` `Testcontainers` `JMH` `Docker` `GitHub Actions` `Prometheus` `Grafana` `AWS S3 / SES` `Render` `Vercel`
-
----
-
-## GitHub Activity
-
-<img src="assets/github-activity-radar.svg" alt="Radar chart of GitHub contributions over the last 12 months: commits, pull requests, issues and code reviews" width="480">
-
-Counts come from the GitHub GraphQL API and are refreshed daily by [a workflow](https://github.com/Ayush0612005/Ayush0612005/blob/main/.github/workflows/update-activity.yml).
+| Area | Tools |
+|---|---|
+| **Languages** | Java · Python · C · C++ · TypeScript · SQL |
+| **Backend** | Spring Boot · Spring Security · Spring AI · Apache Camel · JPA / Hibernate · REST · gRPC · JWT · WebSocket · Flyway · Resilience4j |
+| **Distributed systems** | Raft consensus · Write-ahead logging · Snapshots · Protocol Buffers · Fault injection · Linearizability testing |
+| **AI and retrieval** | RAG · pgvector · Hybrid search · Embeddings · Ollama · Claude API · MCP |
+| **Data and messaging** | PostgreSQL · MySQL · MongoDB · Redis · Apache Kafka · Apache Pulsar |
+| **Testing and operations** | JUnit 5 · Mockito · Testcontainers · JMH · Docker · GitHub Actions · Prometheus · Grafana · AWS S3 / SES · Render · Vercel |
 
 ---
 
 ## Achievements
 
-- **1st Place, NitroStack Hackathon**
-- Smart India Hackathon 2026 (Smart Automation theme); Samsung PRISM GenAI Hackathon 2026, Agentic Code Intelligence track
-- **170+ LeetCode problems** in Java: arrays, strings, linked lists, binary search, sorting, recursion
-- Member, AWS Student Builder Group (Cloud & DevOps) at SRM KTR
+- **1st place, NitroStack Hackathon**
+- Smart India Hackathon 2026 (Smart Automation); Samsung PRISM GenAI Hackathon 2026 (Agentic Code Intelligence track)
+- **190+ LeetCode problems** in Java
+- Member, AWS Student Builder Group (Cloud & DevOps), SRM KTR
 
-## Education
+## Currently exploring
 
-**SRM Institute of Science and Technology, Kattankulathur**  
-B.Tech, Computer Science and Engineering · 2025–2029 · CGPA 9.2 / 10
-
-## Currently learning
-
-System design · Distributed systems (consensus, storage engines) · Evaluating RAG systems · AWS · Advanced DSA
+System design · Consensus and storage engines · Evaluating RAG systems · AWS
 
 ---
 
-## Say hi
-
-[LinkedIn](https://www.linkedin.com/in/ayush-kulshreshtha-dev) · [Email](mailto:ayushkulshreshtha37@gmail.com) · [GitHub](https://github.com/Ayush0612005)
+<p align="center">
+  <a href="https://www.linkedin.com/in/ayush-kulshreshtha-dev">LinkedIn</a> ·
+  <a href="mailto:ayushkulshreshtha37@gmail.com">Email</a> ·
+  Open to backend and distributed-systems internships
+</p>
