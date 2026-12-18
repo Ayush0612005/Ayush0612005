@@ -173,7 +173,6 @@ college clubs, plus a public directory of the 75 clubs at SRM KTR.
 
 - **1st place, NitroStack Hackathon**
 - Smart India Hackathon 2026 (Smart Automation) · Samsung PRISM GenAI Hackathon 2026 (Agentic Code Intelligence track)
-- Member, AWS Student Builder Group (Cloud & DevOps), SRM KTR
 
 **Currently exploring:** system design · consensus and storage engines · evaluating RAG systems · AWS
 
