@@ -8,12 +8,12 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/ayush-kulshreshtha-dev"><img src="https://img.shields.io/badge/LinkedIn-ayush--kulshreshtha--dev-000000?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:ayushkulshreshtha37@gmail.com"><img src="https://img.shields.io/badge/Email-ayushkulshreshtha37%40gmail.com-000000?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+-user%3AAyush0612005&type=pullrequests"><img src="https://img.shields.io/badge/Upstream_PRs-27_merged-000000?style=flat-square&logo=github&logoColor=white" alt="27 merged upstream pull requests"></a>
+  <a href="https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+-user%3AAyush0612005&type=pullrequests"><img src="https://img.shields.io/badge/Upstream_PRs-28_merged-000000?style=flat-square&logo=github&logoColor=white" alt="28 merged upstream pull requests"></a>
 </p>
 
 <table align="center">
   <tr>
-    <td align="center"><b>27</b><br><sub>merged upstream PRs</sub></td>
+    <td align="center"><b>28</b><br><sub>merged upstream PRs</sub></td>
     <td align="center"><b>16</b><br><sub>in Apache Camel</sub></td>
     <td align="center"><b>8</b><br><sub>upstream projects</sub></td>
     <td align="center"><b>PIP-503</b><br><sub>Apache Pulsar proposal</sub></td>
@@ -31,12 +31,13 @@ tests against real infrastructure, measured results, cost control and observabil
 
 ## Open source
 
-**27 merged pull requests across 8 projects**, most of them at the Apache Software Foundation. Every change ships
+**28 merged pull requests across 9 projects**, most of them at the Apache Software Foundation. Every change ships
 with tests, and with an upgrade-guide entry when it changes behaviour.
 
 | Project | Merged | Highlights |
 |---|:---:|---|
 | [Apache Camel](https://github.com/apache/camel) | [16](https://github.com/apache/camel/pulls?q=is%3Apr+author%3AAyush0612005+is%3Amerged) | Fixed a quadratic slowdown in route management · TLS host name verification · MongoDB key-value repository · Pulsar 5 client |
+| [Apache Pulsar](https://github.com/apache/pulsar) | [1](https://github.com/apache/pulsar/pull/28379) | Admin client closes the destination file when a function or package download fails before its request is sent |
 | [Apache Pulsar Connectors](https://github.com/apache/pulsar-connectors) | [5](https://github.com/apache/pulsar-connectors/pulls?q=is%3Apr+author%3AAyush0612005+is%3Amerged) | Debezium 3.7.1 upgrade · JDBC sink batch-failure handling · Redis sink tests on Testcontainers |
 | [OpenTelemetry Java Instrumentation](https://github.com/open-telemetry/opentelemetry-java-instrumentation) | [1](https://github.com/open-telemetry/opentelemetry-java-instrumentation/pull/20442) | `getSpanContext()` on bridged spans: **~135 ns → 1 ns** |
 | [Spring AI](https://github.com/spring-projects/spring-ai) | [1](https://github.com/spring-projects/spring-ai/pull/7350) | Bulk upserts for the MongoDB Atlas vector store, **15–22× faster** |
