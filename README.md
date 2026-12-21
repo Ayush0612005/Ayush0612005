@@ -14,7 +14,7 @@
 <table align="center">
   <tr>
     <td align="center"><b>27</b><br><sub>merged upstream PRs</sub></td>
-    <td align="center"><b>15</b><br><sub>in Apache Camel</sub></td>
+    <td align="center"><b>16</b><br><sub>in Apache Camel</sub></td>
     <td align="center"><b>8</b><br><sub>upstream projects</sub></td>
     <td align="center"><b>PIP-503</b><br><sub>Apache Pulsar proposal</sub></td>
     <td align="center"><b>1st place</b><br><sub>NitroStack Hackathon</sub></td>
