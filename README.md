@@ -1,16 +1,22 @@
-# Ayush Kulshreshtha
+<h1 align="center">Ayush Kulshreshtha</h1>
 
-**Java backend and distributed systems. Contributor to Apache Camel, Apache Pulsar and Spring AI.**
+<p align="center">
+  <b>Java backend and distributed systems. Contributor to Apache Camel, Apache Pulsar and Spring AI.</b>
+</p>
 
-B.Tech CSE student at SRM Institute of Science and Technology (2025–2029), CGPA 9.1 / 10.<br>
-Open to remote internships and jobs.
+<p align="center">
+  B.Tech CSE student at SRM Institute of Science and Technology (2025–2029), CGPA 9.1 / 10.<br>
+  Open to remote internships and jobs.
+</p>
 
-<p>
+<p align="center">
   <a href="https://www.linkedin.com/in/ayush-kulshreshtha-dev"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="32"></a>
   <a href="mailto:ayushkulshreshtha37@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="32"></a>
 </p>
 
-[Open source](#open-source) · [Projects](#featured-projects) · [Tech stack](#tech-stack) · [Recognition](#recognition) · [Contact](#contact)
+<p align="center">
+  <a href="#open-source">Open source</a> · <a href="#featured-projects">Projects</a> · <a href="#tech-stack">Tech stack</a> · <a href="#recognition">Recognition</a> · <a href="#contact">Contact</a>
+</p>
 
 I build backend systems in Java and Spring Boot, and I care about what makes them hold up in production:
 tests against real infrastructure, measured results, cost control and observability.
@@ -22,11 +28,14 @@ tests against real infrastructure, measured results, cost control and observabil
 
 **[31 merged pull requests](https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+-user%3AAyush0612005&type=pullrequests)** in 9 repositories, 27 of them at the Apache Software Foundation.
 
-| Merged | Bug fixes | Features | Performance | Improvements | Maintenance | Reviews |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **31** | 11 | 6 | 5 | 4 | 5 | [3](https://github.com/search?q=reviewed-by%3AAyush0612005+-author%3AAyush0612005+-user%3AAyush0612005+is%3Apr&type=pullrequests) |
+| Project | Merged | Bug&nbsp;fixes | Features | Performance | Improvements | Maintenance | Reviews |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Apache&nbsp;Camel | [19](https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+repo%3Aapache%2Fcamel&type=pullrequests) | 8 | 4 | 3 | 3 | 1 | 2 |
+| Apache&nbsp;Pulsar | [6](https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+repo%3Aapache%2Fpulsar+repo%3Aapache%2Fpulsar-connectors&type=pullrequests) | 1 | – | – | 1 | 4 | 1 |
+| Other&nbsp;projects | 6 | 2 | 2 | 2 | – | – | – |
+| **Total** | **31** | **11** | **6** | **5** | **4** | **5** | [**3**](https://github.com/search?q=reviewed-by%3AAyush0612005+-author%3AAyush0612005+-user%3AAyush0612005+is%3Apr&type=pullrequests) |
 
-### Selected contributions
+### Top contributions
 
 | Project | Contribution | Type | PR |
 |---|---|---|---|
@@ -40,7 +49,7 @@ tests against real infrastructure, measured results, cost control and observabil
 | Apache SkyWalking | HttpClient 5 plugin keeps the caller's span active | Bug fix | [#832](https://github.com/apache/skywalking-java/pull/832) |
 | Keycloak | Fixed HTTP 500 on time-based policies | Bug fix | [#53517](https://github.com/keycloak/keycloak/pull/53517) |
 
-**By project:** Apache Camel 19 · Apache Pulsar 6 · Apache SkyWalking, Apache ShardingSphere, Spring AI, OpenTelemetry, Keycloak and Spring Lens 1 each
+**Merged in:** [Apache Camel](https://github.com/apache/camel) · [Apache Pulsar](https://github.com/apache/pulsar) · [Apache SkyWalking](https://github.com/apache/skywalking-java) · [Apache ShardingSphere](https://github.com/apache/shardingsphere) · [Spring AI](https://github.com/spring-projects/spring-ai) · [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-java-instrumentation) · [Keycloak](https://github.com/keycloak/keycloak) · [Spring Lens](https://github.com/sdlc-pro/spring-lens)
 
 **Design proposal:** [PIP-503](https://github.com/apache/pulsar/pull/27647), topic-scoped subscription permissions for Apache Pulsar, now in the community vote
 
