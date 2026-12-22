@@ -6,9 +6,8 @@ B.Tech CSE student at SRM Institute of Science and Technology (2025–2029), CGP
 Open to remote internships and jobs.
 
 <p>
-  <a href="https://www.linkedin.com/in/ayush-kulshreshtha-dev"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="34"></a>
-  <a href="mailto:ayushkulshreshtha37@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="34"></a>
-  <a href="https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+-user%3AAyush0612005&type=pullrequests"><img src="assets/btn-prs.svg" alt="30 merged pull requests" height="34"></a>
+  <a href="https://www.linkedin.com/in/ayush-kulshreshtha-dev"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="32"></a>
+  <a href="mailto:ayushkulshreshtha37@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="32"></a>
 </p>
 
 [Open source](#open-source) · [Projects](#featured-projects) · [Tech stack](#tech-stack) · [Recognition](#recognition) · [Contact](#contact)
@@ -21,64 +20,29 @@ tests against real infrastructure, measured results, cost control and observabil
 
 ## Open source
 
-**30 merged pull requests across 9 repositories**, 26 of them at the Apache Software Foundation. Changes in
-behaviour ship with tests and an upgrade-guide entry.
+**[31 merged pull requests](https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+-user%3AAyush0612005&type=pullrequests)** in 9 repositories, 27 of them at the Apache Software Foundation.
 
-| Project | Merged | Highlights |
-|---|:---:|---|
-| [Apache Camel](https://github.com/apache/camel) | [18](https://github.com/apache/camel/pulls?q=is%3Apr+author%3AAyush0612005+is%3Amerged) | Fixed a quadratic slowdown in route management · TLS host name verification · MongoDB key-value repository · Pulsar 5 client |
-| Apache Pulsar ([pulsar](https://github.com/apache/pulsar), [pulsar-connectors](https://github.com/apache/pulsar-connectors)) | [6](https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+repo%3Aapache%2Fpulsar+repo%3Aapache%2Fpulsar-connectors&type=pullrequests) | Debezium 3.7.1 upgrade · JDBC sink batch-failure handling · Redis sink tests on Testcontainers · Admin client download leak fix |
-| [OpenTelemetry Java Instrumentation](https://github.com/open-telemetry/opentelemetry-java-instrumentation) | [1](https://github.com/open-telemetry/opentelemetry-java-instrumentation/pull/20442) | `getSpanContext()` on bridged spans: **~135 ns → 1 ns** |
-| [Spring AI](https://github.com/spring-projects/spring-ai) | [1](https://github.com/spring-projects/spring-ai/pull/7350) | Bulk upserts for the MongoDB Atlas vector store, **15–22× faster** |
-| [Apache SkyWalking Java agent](https://github.com/apache/skywalking-java) | [1](https://github.com/apache/skywalking-java/pull/832) | HttpClient 5.x plugin no longer stops the caller's active span (agent 9.8.0) |
-| [Keycloak](https://github.com/keycloak/keycloak) | [1](https://github.com/keycloak/keycloak/pull/53517) | Fixed HTTP 500 on permissions that use a time-based policy |
-| [Apache ShardingSphere](https://github.com/apache/shardingsphere) | [1](https://github.com/apache/shardingsphere/pull/40494) | Firebird proxy reads string literals in alternative quotes |
-| [Spring Lens](https://github.com/sdlc-pro/spring-lens) | [1](https://github.com/sdlc-pro/spring-lens/pull/312) | Bean proxy details in the Bean Explorer |
+| Merged | Bug fixes | Features | Performance | Improvements | Maintenance | Reviews |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **31** | 11 | 6 | 5 | 4 | 5 | [3](https://github.com/search?q=reviewed-by%3AAyush0612005+-author%3AAyush0612005+-user%3AAyush0612005+is%3Apr&type=pullrequests) |
 
-**Design:** [PIP-503](https://github.com/apache/pulsar/pull/27647), topic-scoped subscription permissions for Apache Pulsar,
-approved by maintainers and in the vote. &nbsp;**In review:** [Eclipse Vert.x #6531](https://github.com/eclipse-vertx/vert.x/pull/6531).
+### Selected contributions
 
-<details>
-<summary><b>Show all 18 Apache Camel pull requests</b></summary>
-<br>
-
-| PR | Issue | What changed | Release |
+| Project | Contribution | Type | PR |
 |---|---|---|---|
-| [#30255](https://github.com/apache/camel/pull/30255) | [CAMEL-26893](https://issues.apache.org/jira/browse/CAMEL-26893) | Adding routes with explicit ids no longer slows down quadratically | 4.24.0 |
-| [#30276](https://github.com/apache/camel/pull/30276) | [CAMEL-27094](https://issues.apache.org/jira/browse/CAMEL-27094) | `removeAllRoutes()` made linear with reference-counted endpoints | 4.24.0 |
-| [#30509](https://github.com/apache/camel/pull/30509) | [CAMEL-27235](https://issues.apache.org/jira/browse/CAMEL-27235) | A form field without `=` no longer fails with HTTP 500; RFC 9110 header-name checks | 4.24.0 |
-| [#30514](https://github.com/apache/camel/pull/30514) | [CAMEL-27194](https://issues.apache.org/jira/browse/CAMEL-27194) | MongoDB update and aggregate read `byte[]` JSON bodies: a 2-stage pipeline had become 39 | 4.24.0 |
-| [#30916](https://github.com/apache/camel/pull/30916) | [CAMEL-27310](https://issues.apache.org/jira/browse/CAMEL-27310) | camel-undertow and camel-vertx-http skip invalid HTTP header names | 4.24.0 |
-| [#30917](https://github.com/apache/camel/pull/30917) | [CAMEL-27327](https://issues.apache.org/jira/browse/CAMEL-27327) | MongoDB reads list bodies from streams, stream caches and files | 4.24.0 |
-| [#31040](https://github.com/apache/camel/pull/31040) | [CAMEL-27702](https://issues.apache.org/jira/browse/CAMEL-27702) | camel-ssh timeouts take effect; clear errors instead of NullPointerExceptions | 4.24.0 |
-| [#31066](https://github.com/apache/camel/pull/31066) | [CAMEL-25650](https://issues.apache.org/jira/browse/CAMEL-25650) | TLS host name verification for SSL client parameters | 4.25.0 |
-| [#31220](https://github.com/apache/camel/pull/31220) | [CAMEL-28012](https://issues.apache.org/jira/browse/CAMEL-28012) | The same setting in Camel Main and Spring XML | 4.25.0 |
-| [#31221](https://github.com/apache/camel/pull/31221) | [CAMEL-28013](https://issues.apache.org/jira/browse/CAMEL-28013) | The same setting for the Netty and Netty HTTP clients | 4.25.0 |
-| [#31340](https://github.com/apache/camel/pull/31340) | [CAMEL-27937](https://issues.apache.org/jira/browse/CAMEL-27937) | Five MongoDB fixes, such as a tailable consumer that re-read the whole collection | 4.25.0 |
-| [#31341](https://github.com/apache/camel/pull/31341) | [CAMEL-27940](https://issues.apache.org/jira/browse/CAMEL-27940) | Four Pulsar fixes, such as a leaked `PulsarClient` and a wrong batch size | 4.25.0 |
-| [#31697](https://github.com/apache/camel/pull/31697) | [CAMEL-28273](https://issues.apache.org/jira/browse/CAMEL-28273) | Indexes of a dynamic MongoDB collection created once, not on every message | 4.25.0 |
-| [#31742](https://github.com/apache/camel/pull/31742) | [CAMEL-28283](https://issues.apache.org/jira/browse/CAMEL-28283) | Upgraded camel-pulsar to the Pulsar 5.0.1 client | 4.25.0 |
-| [#31745](https://github.com/apache/camel/pull/31745) | [CAMEL-28284](https://issues.apache.org/jira/browse/CAMEL-28284) | A MongoDB `KeyValueRepository` with entry expiry, for the State Store, Idempotent Consumer, Aggregator and Cache EIP | 4.25.0 |
-| [#32217](https://github.com/apache/camel/pull/32217) | [CAMEL-28003](https://issues.apache.org/jira/browse/CAMEL-28003) | SQL, Redis, Ehcache and Hazelcast repositories configurable from the catalog; `tableName` keeps statements that are set | 4.25.0 |
-| [#32304](https://github.com/apache/camel/pull/32304) | [CAMEL-28779](https://issues.apache.org/jira/browse/CAMEL-28779) | A paused Kafka consumer resumes at the first record it did not process, so none are repeated or skipped | 4.25.0 |
-| [#32305](https://github.com/apache/camel/pull/32305) | [CAMEL-28774](https://issues.apache.org/jira/browse/CAMEL-28774) | A negative SQL `fetchSize` reaches the driver, so MySQL can stream rows one at a time | 4.25.0 |
+| Apache Camel | MongoDB-backed key-value repository | Feature | [#31745](https://github.com/apache/camel/pull/31745) |
+| Apache Camel | TLS host name verification for clients | Feature | [#31066](https://github.com/apache/camel/pull/31066) [#31220](https://github.com/apache/camel/pull/31220) [#31221](https://github.com/apache/camel/pull/31221) |
+| Apache Camel | Removed a quadratic slowdown in route management | Performance | [#30255](https://github.com/apache/camel/pull/30255) [#30276](https://github.com/apache/camel/pull/30276) |
+| Apache Camel | Kafka consumer resumes at the right record | Bug fix | [#32304](https://github.com/apache/camel/pull/32304) |
+| Apache Pulsar | JDBC sink acks only what was committed | Improvement | [#160](https://github.com/apache/pulsar-connectors/pull/160) |
+| Spring AI | Bulk upserts for MongoDB Atlas, **15–22× faster** | Performance | [#7350](https://github.com/spring-projects/spring-ai/pull/7350) |
+| OpenTelemetry | `getSpanContext()` on bridged spans, **~135 ns → 1 ns** | Performance | [#20442](https://github.com/open-telemetry/opentelemetry-java-instrumentation/pull/20442) |
+| Apache SkyWalking | HttpClient 5 plugin keeps the caller's span active | Bug fix | [#832](https://github.com/apache/skywalking-java/pull/832) |
+| Keycloak | Fixed HTTP 500 on time-based policies | Bug fix | [#53517](https://github.com/keycloak/keycloak/pull/53517) |
 
-</details>
+**By project:** Apache Camel 19 · Apache Pulsar 6 · Apache SkyWalking, Apache ShardingSphere, Spring AI, OpenTelemetry, Keycloak and Spring Lens 1 each
 
-<details>
-<summary><b>Show all 6 Apache Pulsar pull requests</b></summary>
-<br>
-
-| PR | What changed |
-|---|---|
-| [pulsar#28379](https://github.com/apache/pulsar/pull/28379) | Admin client closes the destination file when a function or package download fails before its request is sent |
-| [#145](https://github.com/apache/pulsar-connectors/pull/145) | Regression tests proving the Redis sink keeps its socket options in cluster mode |
-| [#156](https://github.com/apache/pulsar-connectors/pull/156) | `RedisSinkTest` on Testcontainers, reading the written value back, with a password-protected case |
-| [#159](https://github.com/apache/pulsar-connectors/pull/159) | Upgraded the Debezium connectors from 3.4.3 to 3.7.1, fixing a Jersey 3 classpath clash |
-| [#160](https://github.com/apache/pulsar-connectors/pull/160) | JDBC sink: a partly failed batch under auto-commit acks only what the driver committed |
-| [#161](https://github.com/apache/pulsar-connectors/pull/161) | Git ignores the SQLite files the JDBC tests leave behind |
-
-</details>
+**Design proposal:** [PIP-503](https://github.com/apache/pulsar/pull/27647), topic-scoped subscription permissions for Apache Pulsar, now in the community vote
 
 ## Featured projects
 
@@ -87,8 +51,8 @@ approved by maintainers and in the vote. &nbsp;**In review:** [Eclipse Vert.x #6
 <a href="https://ayush0612005.github.io/repomind/"><img src="https://raw.githubusercontent.com/Ayush0612005/repomind/main/docs/images/demo.gif" alt="RepoMind: asking a question with cited answers, searching code, exploring a class, and the Grafana dashboard" width="100%"></a>
 
 <p>
-  <a href="https://ayush0612005.github.io/repomind/"><img src="assets/btn-demo.svg" alt="Try the RepoMind demo" height="34"></a>
-  <a href="https://github.com/Ayush0612005/repomind"><img src="assets/btn-source.svg" alt="RepoMind source code" height="34"></a>
+  <a href="https://ayush0612005.github.io/repomind/"><img src="assets/btn-demo.svg" alt="Try the RepoMind demo" height="32"></a>
+  <a href="https://github.com/Ayush0612005/repomind"><img src="assets/btn-source.svg" alt="RepoMind source code" height="32"></a>
 </p>
 
 Ask questions about any GitHub Java repository and get answers that cite the exact lines. It also reviews pull
@@ -115,9 +79,9 @@ requests and serves AI coding agents as an **MCP server**.
 <a href="https://github.com/Ayush0612005/raftkv#results"><img src="https://raw.githubusercontent.com/Ayush0612005/raftkv/main/docs/bench/throughput.svg" alt="RaftKV write throughput vs concurrent clients for 3-node and 5-node clusters" width="100%"></a>
 
 <p>
-  <a href="https://github.com/Ayush0612005/raftkv"><img src="assets/btn-source.svg" alt="RaftKV source code" height="34"></a>
-  <a href="https://github.com/Ayush0612005/raftkv/tree/main/docs"><img src="assets/btn-reports.svg" alt="RaftKV design reports" height="34"></a>
-  <a href="https://github.com/Ayush0612005/raftkv#results"><img src="assets/btn-bench.svg" alt="RaftKV benchmarks" height="34"></a>
+  <a href="https://github.com/Ayush0612005/raftkv"><img src="assets/btn-source.svg" alt="RaftKV source code" height="32"></a>
+  <a href="https://github.com/Ayush0612005/raftkv/tree/main/docs"><img src="assets/btn-reports.svg" alt="RaftKV design reports" height="32"></a>
+  <a href="https://github.com/Ayush0612005/raftkv#results"><img src="assets/btn-bench.svg" alt="RaftKV benchmarks" height="32"></a>
 </p>
 
 A fault-tolerant key-value store on the Raft consensus algorithm in plain Java, no framework: the same problem
@@ -146,8 +110,8 @@ etcd and Kafka's KRaft solve internally.
 <a href="https://clubhub-mocha.vercel.app"><img src="https://raw.githubusercontent.com/Ayush0612005/clubhub-api/main/docs/screenshots/pipeline.png" alt="ClubHub recruitment pipeline" width="100%"></a>
 
 <p>
-  <a href="https://clubhub-mocha.vercel.app"><img src="assets/btn-live.svg" alt="Open the ClubHub live demo" height="34"></a>
-  <a href="https://github.com/Ayush0612005/clubhub-api"><img src="assets/btn-source.svg" alt="ClubHub source code" height="34"></a>
+  <a href="https://clubhub-mocha.vercel.app"><img src="assets/btn-live.svg" alt="Open the ClubHub live demo" height="32"></a>
+  <a href="https://github.com/Ayush0612005/clubhub-api"><img src="assets/btn-source.svg" alt="ClubHub source code" height="32"></a>
 </p>
 
 Recruitment, events with signed QR tickets, verifiable PDF certificates and live notifications for college clubs.
