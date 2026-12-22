@@ -26,14 +26,14 @@ tests against real infrastructure, measured results, cost control and observabil
 
 ## Open source
 
-**[31 merged pull requests](https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+-user%3AAyush0612005&type=pullrequests)** in 9 repositories, 27 of them at the Apache Software Foundation.
+**[32 merged pull requests](https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+-user%3AAyush0612005&type=pullrequests)** in 9 repositories, 28 of them at the Apache Software Foundation.
 
 | Project | Merged | Bug&nbsp;fixes | Features | Performance | Improvements | Maintenance | Reviews |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Apache&nbsp;Camel | [19](https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+repo%3Aapache%2Fcamel&type=pullrequests) | 8 | 4 | 3 | 3 | 1 | 2 |
+| Apache&nbsp;Camel | [20](https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+repo%3Aapache%2Fcamel&type=pullrequests) | 8 | 5 | 3 | 3 | 1 | 2 |
 | Apache&nbsp;Pulsar | [6](https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+repo%3Aapache%2Fpulsar+repo%3Aapache%2Fpulsar-connectors&type=pullrequests) | 1 | – | – | 1 | 4 | 1 |
 | Other&nbsp;projects | 6 | 2 | 2 | 2 | – | – | – |
-| **Total** | **31** | **11** | **6** | **5** | **4** | **5** | [**3**](https://github.com/search?q=reviewed-by%3AAyush0612005+-author%3AAyush0612005+-user%3AAyush0612005+is%3Apr&type=pullrequests) |
+| **Total** | **32** | **11** | **7** | **5** | **4** | **5** | [**3**](https://github.com/search?q=reviewed-by%3AAyush0612005+-author%3AAyush0612005+-user%3AAyush0612005+is%3Apr&type=pullrequests) |
 
 ### Top contributions
 
