@@ -1,187 +1,64 @@
-<h1 align="center">Ayush Kulshreshtha</h1>
+# Ayush Kulshreshtha
 
-<p align="center">
-  <b>Backend engineer in Java &nbsp;·&nbsp; Distributed systems &nbsp;·&nbsp; Apache Camel and Apache Pulsar contributor</b><br>
-  <sub>B.Tech CSE, SRM Institute of Science and Technology (2025–2029) &nbsp;·&nbsp; CGPA 9.2 / 10</sub>
-</p>
+**Java backend engineer working on distributed systems. Contributor to Apache Camel and Apache Pulsar.**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ayush-kulshreshtha-dev"><img src="https://img.shields.io/badge/LinkedIn-ayush--kulshreshtha--dev-000000?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:ayushkulshreshtha37@gmail.com"><img src="https://img.shields.io/badge/Email-ayushkulshreshtha37%40gmail.com-000000?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+-user%3AAyush0612005&type=pullrequests"><img src="https://img.shields.io/badge/Upstream_PRs-28_merged-000000?style=flat-square&logo=github&logoColor=white" alt="28 merged upstream pull requests"></a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/ayush-kulshreshtha-dev) · [Email](mailto:ayushkulshreshtha37@gmail.com) · [28 merged upstream PRs](https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+-user%3AAyush0612005&type=pullrequests)
 
-<table align="center">
-  <tr>
-    <td align="center"><b>28</b><br><sub>merged upstream PRs</sub></td>
-    <td align="center"><b>16</b><br><sub>in Apache Camel</sub></td>
-    <td align="center"><b>8</b><br><sub>upstream projects</sub></td>
-    <td align="center"><b>PIP-503</b><br><sub>Apache Pulsar proposal</sub></td>
-    <td align="center"><b>1st place</b><br><sub>NitroStack Hackathon</sub></td>
-  </tr>
-</table>
+I build backend systems in Java and Spring Boot, and fix bugs and performance problems in the open-source projects they depend on. I'm in my second year of B.Tech CSE at SRM Institute of Science and Technology (2025–2029, CGPA 9.1).
 
-I build backend systems in Java and Spring Boot, and I care about what makes them hold up in production:
-tests against real infrastructure, measured results, cost control and observability.
+**Open to backend and distributed-systems internships for 2027.**
 
-- **Upstream:** bug fixes, performance work and features in Apache Camel, Apache Pulsar, OpenTelemetry, Spring AI and Keycloak
-- **Own work:** a Raft-based replicated key-value store written from scratch, a RAG service for Java codebases, and a multi-tenant SaaS on Kafka
+## Projects
 
----
+### [RaftKV](https://github.com/Ayush0612005/raftkv): replicated key-value store on Raft
+
+Leader election, log replication, snapshots and a write-ahead log in plain Java 25, with no framework. Clients get linearizable, exactly-once operations.
+
+- **16,000 writes/s** on a 3-node cluster with fsync on (128 clients, all nodes on one laptop). Group commit scales throughput about 40× from a single client.
+- Tested with a fault-injecting network and a linearizability checker. CI kills and partitions a real Docker cluster on every push.
+
+`Java 25` `gRPC` `Protocol Buffers` `JMH` `Docker` · [Benchmarks](https://github.com/Ayush0612005/raftkv#results) · [Design reports](https://github.com/Ayush0612005/raftkv/tree/main/docs)
+
+### [RepoMind](https://github.com/Ayush0612005/repomind): code search and Q&A for Java repositories
+
+Answers questions about a codebase with citations to the exact lines, reviews pull requests, and serves coding agents over MCP.
+
+- Hybrid pgvector and full-text retrieval finds the right code in the **top 5 for 90%** of a 40-question eval, against 75% for keyword search alone. The eval gates CI.
+- Kafka ingestion with idempotent workers, a two-tier answer cache, token budgets in Redis, and model failover behind circuit breakers.
+
+`Spring Boot 4` `Spring AI` `PostgreSQL` `Kafka` `Redis` `Grafana` · [Demo](https://ayush0612005.github.io/repomind/)
+
+### [ClubHub](https://github.com/Ayush0612005/clubhub-api): multi-tenant SaaS for college clubs
+
+Recruitment pipelines, event tickets with signed QR codes, and verifiable certificates.
+
+- Each club has its own PostgreSQL schema, so tenant isolation doesn't depend on every query being written correctly.
+- **204 tests** against real PostgreSQL, Kafka and Redis on every push.
+
+`Spring Boot 4` `PostgreSQL` `Kafka` `Redis` `React` `TypeScript` · [Live demo, no sign-up](https://clubhub-mocha.vercel.app)
 
 ## Open source
 
-**28 merged pull requests across 9 projects**, most of them at the Apache Software Foundation. Every change ships
-with tests, and with an upgrade-guide entry when it changes behaviour.
+28 merged pull requests across 9 repositories, 24 of them in Apache Software Foundation projects.
 
-| Project | Merged | Highlights |
+| Project | Merged | Selected work |
 |---|:---:|---|
-| [Apache Camel](https://github.com/apache/camel) | [16](https://github.com/apache/camel/pulls?q=is%3Apr+author%3AAyush0612005+is%3Amerged) | Fixed a quadratic slowdown in route management · TLS host name verification · MongoDB key-value repository · Pulsar 5 client |
-| [Apache Pulsar](https://github.com/apache/pulsar) | [1](https://github.com/apache/pulsar/pull/28379) | Admin client closes the destination file when a function or package download fails before its request is sent |
-| [Apache Pulsar Connectors](https://github.com/apache/pulsar-connectors) | [5](https://github.com/apache/pulsar-connectors/pulls?q=is%3Apr+author%3AAyush0612005+is%3Amerged) | Debezium 3.7.1 upgrade · JDBC sink batch-failure handling · Redis sink tests on Testcontainers |
-| [OpenTelemetry Java Instrumentation](https://github.com/open-telemetry/opentelemetry-java-instrumentation) | [1](https://github.com/open-telemetry/opentelemetry-java-instrumentation/pull/20442) | `getSpanContext()` on bridged spans: **~135 ns → 1 ns** |
-| [Spring AI](https://github.com/spring-projects/spring-ai) | [1](https://github.com/spring-projects/spring-ai/pull/7350) | Bulk upserts for the MongoDB Atlas vector store, **15–22× faster** |
-| [Apache SkyWalking Java agent](https://github.com/apache/skywalking-java) | [1](https://github.com/apache/skywalking-java/pull/832) | HttpClient 5.x plugin no longer stops the caller's active span (agent 9.8.0) |
-| [Keycloak](https://github.com/keycloak/keycloak) | [1](https://github.com/keycloak/keycloak/pull/53517) | Fixed HTTP 500 on permissions that use a time-based policy |
-| [Apache ShardingSphere](https://github.com/apache/shardingsphere) | [1](https://github.com/apache/shardingsphere/pull/40494) | Firebird proxy reads string literals in alternative quotes |
-| [Spring Lens](https://github.com/sdlc-pro/spring-lens) | [1](https://github.com/sdlc-pro/spring-lens/pull/312) | Bean proxy details in the Bean Explorer |
+| [Apache Camel](https://github.com/apache/camel/pulls?q=is%3Apr+author%3AAyush0612005+is%3Amerged) | 16 | [Removed a quadratic slowdown](https://github.com/apache/camel/pull/30255) when adding routes · [TLS host name verification](https://github.com/apache/camel/pull/31066) · [MongoDB key-value repository](https://github.com/apache/camel/pull/31745) |
+| [Apache Pulsar Connectors](https://github.com/apache/pulsar-connectors/pulls?q=is%3Apr+author%3AAyush0612005+is%3Amerged) | 5 | [Debezium 3.7.1 upgrade](https://github.com/apache/pulsar-connectors/pull/159) · [JDBC sink batch-failure handling](https://github.com/apache/pulsar-connectors/pull/160) |
+| [Apache Pulsar](https://github.com/apache/pulsar/pull/28379) | 1 | File leak when a function or package download fails |
+| [Apache SkyWalking](https://github.com/apache/skywalking-java/pull/832) | 1 | HttpClient 5.x plugin no longer closes the caller's active span (agent 9.8.0) |
+| [Apache ShardingSphere](https://github.com/apache/shardingsphere/pull/40494) | 1 | Alternative quoted strings in the Firebird SQL parser |
+| [Spring AI](https://github.com/spring-projects/spring-ai/pull/7350) | 1 | Bulk upserts for the MongoDB Atlas vector store, 15–22× faster |
+| [OpenTelemetry Java](https://github.com/open-telemetry/opentelemetry-java-instrumentation/pull/20442) | 1 | `getSpanContext()` on bridged spans, from about 135 ns to 1 ns |
+| [Keycloak](https://github.com/keycloak/keycloak/pull/53517) | 1 | HTTP 500 on permissions that use a time-based policy |
+| [Spring Lens](https://github.com/sdlc-pro/spring-lens/pull/312) | 1 | Bean proxy details in the Bean Explorer |
 
-**Design:** [PIP-503](https://github.com/apache/pulsar/pull/27647), topic-scoped subscription permissions for Apache Pulsar,
-approved by maintainers and in the vote. &nbsp;**In review:** [Eclipse Vert.x #6531](https://github.com/eclipse-vertx/vert.x/pull/6531).
+**Design proposal:** author of [PIP-503](https://github.com/apache/pulsar/pull/27647), topic-scoped subscription permissions for Apache Pulsar. The vote is open.
 
-<details>
-<summary><b>Apache Camel: all 16 pull requests</b></summary>
-<br>
+## Tools
 
-| PR | Issue | What changed | Release |
-|---|---|---|---|
-| [#30255](https://github.com/apache/camel/pull/30255) | [CAMEL-26893](https://issues.apache.org/jira/browse/CAMEL-26893) | Adding routes with explicit ids no longer slows down quadratically | 4.24.0 |
-| [#30276](https://github.com/apache/camel/pull/30276) | [CAMEL-27094](https://issues.apache.org/jira/browse/CAMEL-27094) | `removeAllRoutes()` made linear with reference-counted endpoints | 4.24.0 |
-| [#30509](https://github.com/apache/camel/pull/30509) | [CAMEL-27235](https://issues.apache.org/jira/browse/CAMEL-27235) | A form field without `=` no longer fails with HTTP 500; RFC 9110 header-name checks | 4.24.0 |
-| [#30514](https://github.com/apache/camel/pull/30514) | [CAMEL-27194](https://issues.apache.org/jira/browse/CAMEL-27194) | MongoDB update and aggregate read `byte[]` JSON bodies: a 2-stage pipeline had become 39 | 4.24.0 |
-| [#30916](https://github.com/apache/camel/pull/30916) | [CAMEL-27310](https://issues.apache.org/jira/browse/CAMEL-27310) | camel-undertow and camel-vertx-http skip invalid HTTP header names | 4.24.0 |
-| [#30917](https://github.com/apache/camel/pull/30917) | [CAMEL-27327](https://issues.apache.org/jira/browse/CAMEL-27327) | MongoDB reads list bodies from streams, stream caches and files | 4.24.0 |
-| [#31040](https://github.com/apache/camel/pull/31040) | [CAMEL-27702](https://issues.apache.org/jira/browse/CAMEL-27702) | camel-ssh timeouts take effect; clear errors instead of NullPointerExceptions | 4.24.0 |
-| [#31066](https://github.com/apache/camel/pull/31066) | [CAMEL-25650](https://issues.apache.org/jira/browse/CAMEL-25650) | TLS host name verification for SSL client parameters | 4.25.0 |
-| [#31220](https://github.com/apache/camel/pull/31220) | [CAMEL-28012](https://issues.apache.org/jira/browse/CAMEL-28012) | The same setting in Camel Main and Spring XML | 4.25.0 |
-| [#31221](https://github.com/apache/camel/pull/31221) | [CAMEL-28013](https://issues.apache.org/jira/browse/CAMEL-28013) | The same setting for the Netty and Netty HTTP clients | 4.25.0 |
-| [#31340](https://github.com/apache/camel/pull/31340) | [CAMEL-27937](https://issues.apache.org/jira/browse/CAMEL-27937) | Five MongoDB fixes, such as a tailable consumer that re-read the whole collection | 4.25.0 |
-| [#31341](https://github.com/apache/camel/pull/31341) | [CAMEL-27940](https://issues.apache.org/jira/browse/CAMEL-27940) | Four Pulsar fixes, such as a leaked `PulsarClient` and a wrong batch size | 4.25.0 |
-| [#31697](https://github.com/apache/camel/pull/31697) | [CAMEL-28273](https://issues.apache.org/jira/browse/CAMEL-28273) | Indexes of a dynamic MongoDB collection created once, not on every message | 4.25.0 |
-| [#31742](https://github.com/apache/camel/pull/31742) | [CAMEL-28283](https://issues.apache.org/jira/browse/CAMEL-28283) | Upgraded camel-pulsar to the Pulsar 5.0.1 client | 4.25.0 |
-| [#31745](https://github.com/apache/camel/pull/31745) | [CAMEL-28284](https://issues.apache.org/jira/browse/CAMEL-28284) | A MongoDB `KeyValueRepository` with entry expiry, for the State Store, Idempotent Consumer, Aggregator and Cache EIP | 4.25.0 |
-| [#32217](https://github.com/apache/camel/pull/32217) | [CAMEL-28003](https://issues.apache.org/jira/browse/CAMEL-28003) | SQL, Redis, Ehcache and Hazelcast repositories configurable from the catalog; `tableName` keeps statements that are set | 4.25.0 |
+**Backend:** Java, Spring Boot, Spring Security, JPA/Hibernate, gRPC, REST<br>
+**Data and messaging:** PostgreSQL, MySQL, Redis, MongoDB, Kafka, Pulsar<br>
+**Testing and operations:** JUnit 5, Testcontainers, JMH, Docker, GitHub Actions, Prometheus, Grafana
 
-</details>
-
-<details>
-<summary><b>Apache Pulsar Connectors: all 5 pull requests</b></summary>
-<br>
-
-| PR | What changed |
-|---|---|
-| [#145](https://github.com/apache/pulsar-connectors/pull/145) | Regression tests proving the Redis sink keeps its socket options in cluster mode |
-| [#156](https://github.com/apache/pulsar-connectors/pull/156) | `RedisSinkTest` on Testcontainers, reading the written value back, with a password-protected case |
-| [#159](https://github.com/apache/pulsar-connectors/pull/159) | Upgraded the Debezium connectors from 3.4.3 to 3.7.1, fixing a Jersey 3 classpath clash |
-| [#160](https://github.com/apache/pulsar-connectors/pull/160) | JDBC sink: a partly failed batch under auto-commit acks only what the driver committed |
-| [#161](https://github.com/apache/pulsar-connectors/pull/161) | Git ignores the SQLite files the JDBC tests leave behind |
-
-</details>
-
----
-
-## Featured projects
-
-### [RepoMind](https://github.com/Ayush0612005/repomind) — codebase intelligence for Java repositories
-
-**[Try the demo](https://ayush0612005.github.io/repomind/)** · [Source](https://github.com/Ayush0612005/repomind)
-
-<a href="https://ayush0612005.github.io/repomind/"><img src="https://raw.githubusercontent.com/Ayush0612005/repomind/main/docs/images/demo.gif" alt="RepoMind: asking a question with cited answers, searching code, exploring a class, and the Grafana dashboard" width="720"></a>
-
-Ask questions about any GitHub Java repository and get answers that cite the exact lines. RepoMind also reviews
-pull requests from GitHub webhooks and serves AI coding agents as an **MCP server**.
-
-- **Indexing:** Kafka ingestion with idempotent workers; JavaParser splits code into class outlines and per-method chunks
-- **Hybrid retrieval:** pgvector similarity + Postgres full-text search, fused with reciprocal rank fusion
-- **Cost and resilience:** two-tier answer cache (Redis + pgvector semantic), per-client rate limits and token budgets in Redis, Claude → Ollama failover behind circuit breakers
-- **Measured:** a 40-question labelled eval gates CI; hybrid search puts the right code in the top 5 for **90%** of questions (keyword-only: 75%)
-- **Operated:** Prometheus metrics, a 30-panel Grafana dashboard, a production Compose stack behind Caddy
-
-`Java 25` `Spring Boot 4` `Spring AI` `PostgreSQL + pgvector` `Kafka` `Redis` `Resilience4j` `Testcontainers`
-
-### [RaftKV](https://github.com/Ayush0612005/raftkv) — a replicated key-value store on Raft, from scratch
-
-**[Source, design reports and benchmarks](https://github.com/Ayush0612005/raftkv)**
-
-<a href="https://github.com/Ayush0612005/raftkv#results"><img src="https://raw.githubusercontent.com/Ayush0612005/raftkv/main/docs/bench/throughput.svg" alt="RaftKV write throughput vs concurrent clients for 3-node and 5-node clusters" width="720"></a>
-
-A fault-tolerant key-value store on the Raft consensus algorithm in plain Java, no framework: the same problem
-etcd and Kafka's KRaft solve internally. Every phase has a written design report and a test gate.
-
-- **Consensus:** leader election, log replication with accelerated backtracking, the §5.4.2 commit rule, snapshots and InstallSnapshot
-- **Own storage engine:** append-only write-ahead log with CRC32C records, group-commit fsync and torn-write recovery; atomic snapshot files
-- **Linearizable, exactly-once:** every operation goes through the log; a per-client dedup table (kept in snapshots) makes retries safe
-- **Tested against failure:** a simulated network that drops, delays, reorders and partitions messages and crashes nodes; a linearizability checker; CI kills and partitions a live Docker cluster
-- **Measured:** up to **16K writes/s** on 3 nodes with fsync; group commit scales throughput ~40× from 1 to 128 clients
-
-`Java 25` `gRPC` `Protocol Buffers` `Virtual threads` `Docker Compose` `JUnit 5` `JMH` `GitHub Actions`
-
-### [ClubHub](https://github.com/Ayush0612005/clubhub-api) — multi-tenant SaaS for college clubs
-
-**[Try the live demo](https://clubhub-mocha.vercel.app)** (one click, no sign-up) · [Source](https://github.com/Ayush0612005/clubhub-api)
-
-<a href="https://clubhub-mocha.vercel.app"><img src="https://raw.githubusercontent.com/Ayush0612005/clubhub-api/main/docs/screenshots/pipeline.png" alt="ClubHub recruitment pipeline" width="720"></a>
-
-Recruitment pipelines, events with signed QR tickets, verifiable PDF certificates and live notifications for
-college clubs, plus a public directory of the 75 clubs at SRM KTR.
-
-- **Tenant isolation in the database:** a PostgreSQL schema per club, selected from a signed JWT claim, with membership re-checked on every request
-- **Auth:** 15-minute JWTs and rotating refresh tokens; replaying an old one revokes the whole login
-- **Correct under concurrency:** row locks keep event capacity exact; a unique constraint stops double check-ins
-- **Event-driven:** domain events published to Kafka after commit, idempotent consumers, a dead-letter topic, WebSocket push
-- **Tested for real:** 204 tests on PostgreSQL 18, Kafka and Redis via Testcontainers, on every push
-
-`Java 25` `Spring Boot 4` `PostgreSQL` `Kafka` `Redis` `WebSocket` `React 19` `TypeScript`
-
-<details>
-<summary><b>Earlier projects</b></summary>
-<br>
-
-| Project | What it is | Stack |
-|---|---|---|
-| [E-Commerce Full Stack](https://github.com/Ayush0612005/ecommerce-fullstack) · [live](https://ecommerce-frontend-3oyq.onrender.com) | Store with JWT auth, cart, checkout, payments, orders and an admin dashboard | Spring Boot, React, TypeScript, TiDB Cloud, Docker |
-| [Expense Tracker](https://github.com/Ayush0612005/expense_tracker) | REST API with Redis caching and Kafka event-driven auditing | Spring Boot, MySQL, Redis, Kafka, JWT |
-| [URL Shortener](https://github.com/Ayush0612005/url-shortener-springboot) | Short links with Redis cache-aside redirects and click analytics | Spring Boot, MySQL, Redis, JWT, JUnit |
-| [Library Management System](https://github.com/Ayush0612005/library-management-system-springboot) | Books, users and issue/return workflows behind Spring Security | Spring Boot, Spring Data JPA, MySQL, JWT |
-
-</details>
-
----
-
-## Tech stack
-
-| Area | Tools |
-|---|---|
-| **Languages** | Java · Python · C · C++ · TypeScript · SQL |
-| **Backend** | Spring Boot · Spring Security · Spring AI · Apache Camel · JPA / Hibernate · REST · gRPC · JWT · WebSocket · Flyway · Resilience4j |
-| **Distributed systems** | Raft consensus · Write-ahead logging · Snapshots · Protocol Buffers · Fault injection · Linearizability testing |
-| **AI and retrieval** | RAG · pgvector · Hybrid search · Embeddings · Ollama · Claude API · MCP |
-| **Data and messaging** | PostgreSQL · MySQL · MongoDB · Redis · Apache Kafka · Apache Pulsar |
-| **Testing and operations** | JUnit 5 · Mockito · Testcontainers · JMH · Docker · GitHub Actions · Prometheus · Grafana · AWS S3 / SES · Render · Vercel |
-
----
-
-## Recognition
-
-- **1st place, NitroStack Hackathon**
-- Smart India Hackathon 2026 (Smart Automation) · Samsung PRISM GenAI Hackathon 2026 (Agentic Code Intelligence track)
-
-**Currently exploring:** system design · consensus and storage engines · evaluating RAG systems · AWS
-
----
-
-<p align="center">
-  <b>Open to backend and distributed-systems internships.</b><br>
-  <a href="https://www.linkedin.com/in/ayush-kulshreshtha-dev">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:ayushkulshreshtha37@gmail.com">ayushkulshreshtha37@gmail.com</a>
-</p>
+<sub>1st place, NitroStack Hackathon. Also building [Kargan](https://ayush0612005.github.io/kargan-releases/), a Windows app where one coding agent writes, another reviews, and nothing lands without approval.</sub>
