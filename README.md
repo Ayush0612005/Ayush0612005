@@ -89,16 +89,24 @@ approved by maintainers and in the vote. &nbsp;**In review:** [Eclipse Vert.x #6
   <a href="https://github.com/Ayush0612005/repomind"><img src="assets/btn-source.svg" alt="RepoMind source code" height="34"></a>
 </p>
 
-Ask questions about any GitHub Java repository and get answers that cite the exact lines. RepoMind also reviews
-pull requests from GitHub webhooks and serves AI coding agents as an **MCP server**.
+Ask questions about any GitHub Java repository and get answers that cite the exact lines. It also reviews pull
+requests and serves AI coding agents as an **MCP server**.
 
-- **Indexing:** Kafka ingestion with idempotent workers; JavaParser splits code into class outlines and per-method chunks
-- **Hybrid retrieval:** pgvector similarity + Postgres full-text search, fused with reciprocal rank fusion
-- **Cost and resilience:** two-tier answer cache (Redis + pgvector semantic), per-client rate limits and token budgets in Redis, Claude → Ollama failover behind circuit breakers
-- **Measured:** a 40-question labelled eval gates CI; hybrid search puts the right code in the top 5 for **90%** of questions (keyword-only: 75%)
-- **Operated:** Prometheus metrics, a 30-panel Grafana dashboard, a production Compose stack behind Caddy
+- **Hybrid retrieval:** pgvector similarity and Postgres full-text search, fused with reciprocal rank fusion
+- **Measured:** the right code is in the top 5 for **90%** of 40 labelled questions (keyword-only: 75%)
+- **Cost and resilience:** two-tier answer cache, token budgets, and Claude → Ollama failover behind circuit breakers
 
 `Java 25` `Spring Boot 4` `Spring AI` `PostgreSQL + pgvector` `Kafka` `Redis` `Resilience4j` `Testcontainers`
+
+<details>
+<summary><b>More details</b></summary>
+<br>
+
+- **Indexing:** Kafka ingestion with idempotent workers; JavaParser splits code into class outlines and per-method chunks
+- **Caching and limits:** exact answers in Redis, similar questions in pgvector, per-client rate limits in Redis
+- **Operated:** Prometheus metrics, a 30-panel Grafana dashboard, a production Compose stack behind Caddy
+
+</details>
 
 ### RaftKV: a replicated key-value store on Raft, from scratch
 
@@ -111,15 +119,25 @@ pull requests from GitHub webhooks and serves AI coding agents as an **MCP serve
 </p>
 
 A fault-tolerant key-value store on the Raft consensus algorithm in plain Java, no framework: the same problem
-etcd and Kafka's KRaft solve internally. Every phase has a written design report and a test gate.
+etcd and Kafka's KRaft solve internally.
 
-- **Consensus:** leader election, log replication with accelerated backtracking, the §5.4.2 commit rule, snapshots and InstallSnapshot
-- **Own storage engine:** append-only write-ahead log with CRC32C records, group-commit fsync and torn-write recovery; atomic snapshot files
-- **Linearizable, exactly-once:** every operation goes through the log; a per-client dedup table (kept in snapshots) makes retries safe
-- **Tested against failure:** a simulated network that drops, delays, reorders and partitions messages and crashes nodes; a linearizability checker; CI kills and partitions a live Docker cluster
-- **Measured:** up to **16K writes/s** on 3 nodes with fsync, all on one laptop; group commit scales throughput ~40× from 1 to 128 clients
+- **Consensus and storage:** leader election, log replication, snapshots, and a write-ahead log with crash recovery
+- **Tested against failure:** a linearizability checker, a simulated faulty network, and CI that kills and partitions a live cluster
+- **Measured:** up to **16K writes/s** on 3 nodes with fsync, all on one laptop
 
 `Java 25` `gRPC` `Protocol Buffers` `Virtual threads` `Docker Compose` `JUnit 5` `JMH` `GitHub Actions`
+
+<details>
+<summary><b>More details</b></summary>
+<br>
+
+- **Raft:** accelerated log backtracking, the §5.4.2 commit rule and InstallSnapshot
+- **Write-ahead log:** CRC32C records, group-commit fsync and torn-write recovery; atomic snapshot files
+- **Linearizable, exactly-once:** every operation goes through the log; a per-client dedup table (kept in snapshots) makes retries safe
+- **Scaling:** group commit raises throughput ~40× from 1 to 128 clients
+- **Documented:** every phase has a written design report and a test gate
+
+</details>
 
 ### ClubHub: multi-tenant SaaS for college clubs
 
@@ -130,16 +148,24 @@ etcd and Kafka's KRaft solve internally. Every phase has a written design report
   <a href="https://github.com/Ayush0612005/clubhub-api"><img src="assets/btn-source.svg" alt="ClubHub source code" height="34"></a>
 </p>
 
-Recruitment pipelines, events with signed QR tickets, verifiable PDF certificates and live notifications for
-college clubs, plus a public directory of the 75 clubs at SRM KTR. The live demo needs no sign-up.
+Recruitment, events with signed QR tickets, verifiable PDF certificates and live notifications for college clubs.
+The live demo needs no sign-up.
 
-- **Tenant isolation in the database:** a PostgreSQL schema per club, selected from a signed JWT claim, with membership re-checked on every request
-- **Auth:** 15-minute JWTs and rotating refresh tokens; replaying an old one revokes the whole login
-- **Correct under concurrency:** row locks keep event capacity exact; a unique constraint stops double check-ins
-- **Event-driven:** domain events published to Kafka after commit, idempotent consumers, a dead-letter topic, WebSocket push
+- **Tenant isolation in the database:** a PostgreSQL schema per club, with membership re-checked on every request
+- **Event-driven:** Kafka events published after commit, idempotent consumers, a dead-letter topic, WebSocket push
 - **Tested for real:** 204 tests on PostgreSQL 18, Kafka and Redis via Testcontainers, on every push
 
 `Java 25` `Spring Boot 4` `PostgreSQL` `Kafka` `Redis` `WebSocket` `React 19` `TypeScript`
+
+<details>
+<summary><b>More details</b></summary>
+<br>
+
+- **Auth:** 15-minute JWTs and rotating refresh tokens; replaying an old one revokes the whole login
+- **Correct under concurrency:** row locks keep event capacity exact; a unique constraint stops double check-ins
+- **Campus directory:** a public list of the 75 clubs at SRM KTR
+
+</details>
 
 <details>
 <summary><b>Show earlier projects</b></summary>
