@@ -11,7 +11,7 @@ Open to remote internships and jobs.
   <a href="https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+-user%3AAyush0612005&type=pullrequests"><img src="assets/btn-prs.svg" alt="28 merged pull requests" height="34"></a>
 </p>
 
-[Open source](#open-source) · [Projects](#featured-projects) · [Tech stack](#tech-stack) · [Recognition](#recognition)
+[Open source](#open-source) · [Projects](#featured-projects) · [Tech stack](#tech-stack) · [Recognition](#recognition) · [Contact](#contact)
 
 I build backend systems in Java and Spring Boot, and I care about what makes them hold up in production:
 tests against real infrastructure, measured results, cost control and observability.
@@ -147,10 +147,10 @@ college clubs, plus a public directory of the 75 clubs at SRM KTR. The live demo
 
 | Project | What it is | Stack |
 |---|---|---|
-| [E-Commerce Full Stack](https://github.com/Ayush0612005/ecommerce-fullstack) · [live](https://ecommerce-frontend-3oyq.onrender.com) | Store with JWT auth, cart, checkout, payments, orders and an admin dashboard | Spring Boot, React, TypeScript, TiDB Cloud, Docker |
-| [Expense Tracker](https://github.com/Ayush0612005/expense_tracker) | REST API with Redis caching and Kafka event-driven auditing | Spring Boot, MySQL, Redis, Kafka, JWT |
-| [URL Shortener](https://github.com/Ayush0612005/url-shortener-springboot) | Short links with Redis cache-aside redirects and click analytics | Spring Boot, MySQL, Redis, JWT, JUnit |
-| [Library Management System](https://github.com/Ayush0612005/library-management-system-springboot) | Books, users and issue/return workflows behind Spring Security | Spring Boot, Spring Data JPA, MySQL, JWT |
+| [E-Commerce Full Stack](https://github.com/Ayush0612005/ecommerce-fullstack) · [live](https://ecommerce-frontend-3oyq.onrender.com) | Store with JWT auth, cart, coupons, checkout, orders and an admin dashboard | Spring Boot, React, TypeScript, TiDB Cloud, Docker |
+| [Expense Tracker](https://github.com/Ayush0612005/expense_tracker) | REST API for expenses, budgets, recurring entries and reports, with Redis caching | Spring Boot, MySQL, Redis, JWT |
+| [URL Shortener](https://github.com/Ayush0612005/url-shortener-springboot) | Short links with expiry dates, Redis caching and click analytics | Spring Boot, MySQL, Redis, JWT, JUnit |
+| [Library Management System](https://github.com/Ayush0612005/library-management-system-springboot) | Books, students and issue/return workflows behind Spring Security | Spring Boot, Spring Data JPA, MySQL, JWT |
 
 </details>
 
@@ -167,7 +167,7 @@ college clubs, plus a public directory of the 75 clubs at SRM KTR. The live demo
 
 ## Recognition
 
-- **1st place, NitroStack Hackathon**
+- **1st prize, NitroStack Hackathon**
 - Smart India Hackathon 2026 (Smart Automation) · Samsung PRISM GenAI Hackathon 2026 (Agentic Code Intelligence track)
 
 **Currently exploring:** system design · consensus and storage engines · evaluating RAG systems · AWS
