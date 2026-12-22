@@ -8,7 +8,7 @@ Open to remote internships and jobs.
 <p>
   <a href="https://www.linkedin.com/in/ayush-kulshreshtha-dev"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="34"></a>
   <a href="mailto:ayushkulshreshtha37@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="34"></a>
-  <a href="https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+-user%3AAyush0612005&type=pullrequests"><img src="assets/btn-prs.svg" alt="28 merged pull requests" height="34"></a>
+  <a href="https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+-user%3AAyush0612005&type=pullrequests"><img src="assets/btn-prs.svg" alt="30 merged pull requests" height="34"></a>
 </p>
 
 [Open source](#open-source) · [Projects](#featured-projects) · [Tech stack](#tech-stack) · [Recognition](#recognition) · [Contact](#contact)
@@ -21,12 +21,12 @@ tests against real infrastructure, measured results, cost control and observabil
 
 ## Open source
 
-**28 merged pull requests across 9 repositories**, 24 of them at the Apache Software Foundation. Changes in
+**30 merged pull requests across 9 repositories**, 26 of them at the Apache Software Foundation. Changes in
 behaviour ship with tests and an upgrade-guide entry.
 
 | Project | Merged | Highlights |
 |---|:---:|---|
-| [Apache Camel](https://github.com/apache/camel) | [16](https://github.com/apache/camel/pulls?q=is%3Apr+author%3AAyush0612005+is%3Amerged) | Fixed a quadratic slowdown in route management · TLS host name verification · MongoDB key-value repository · Pulsar 5 client |
+| [Apache Camel](https://github.com/apache/camel) | [18](https://github.com/apache/camel/pulls?q=is%3Apr+author%3AAyush0612005+is%3Amerged) | Fixed a quadratic slowdown in route management · TLS host name verification · MongoDB key-value repository · Pulsar 5 client |
 | [Apache Pulsar](https://github.com/apache/pulsar) | [1](https://github.com/apache/pulsar/pull/28379) | Admin client closes the destination file when a function or package download fails before its request is sent |
 | [Apache Pulsar Connectors](https://github.com/apache/pulsar-connectors) | [5](https://github.com/apache/pulsar-connectors/pulls?q=is%3Apr+author%3AAyush0612005+is%3Amerged) | Debezium 3.7.1 upgrade · JDBC sink batch-failure handling · Redis sink tests on Testcontainers |
 | [OpenTelemetry Java Instrumentation](https://github.com/open-telemetry/opentelemetry-java-instrumentation) | [1](https://github.com/open-telemetry/opentelemetry-java-instrumentation/pull/20442) | `getSpanContext()` on bridged spans: **~135 ns → 1 ns** |
@@ -40,7 +40,7 @@ behaviour ship with tests and an upgrade-guide entry.
 approved by maintainers and in the vote. &nbsp;**In review:** [Eclipse Vert.x #6531](https://github.com/eclipse-vertx/vert.x/pull/6531).
 
 <details>
-<summary><b>Show all 16 Apache Camel pull requests</b></summary>
+<summary><b>Show all 18 Apache Camel pull requests</b></summary>
 <br>
 
 | PR | Issue | What changed | Release |
@@ -61,6 +61,8 @@ approved by maintainers and in the vote. &nbsp;**In review:** [Eclipse Vert.x #6
 | [#31742](https://github.com/apache/camel/pull/31742) | [CAMEL-28283](https://issues.apache.org/jira/browse/CAMEL-28283) | Upgraded camel-pulsar to the Pulsar 5.0.1 client | 4.25.0 |
 | [#31745](https://github.com/apache/camel/pull/31745) | [CAMEL-28284](https://issues.apache.org/jira/browse/CAMEL-28284) | A MongoDB `KeyValueRepository` with entry expiry, for the State Store, Idempotent Consumer, Aggregator and Cache EIP | 4.25.0 |
 | [#32217](https://github.com/apache/camel/pull/32217) | [CAMEL-28003](https://issues.apache.org/jira/browse/CAMEL-28003) | SQL, Redis, Ehcache and Hazelcast repositories configurable from the catalog; `tableName` keeps statements that are set | 4.25.0 |
+| [#32304](https://github.com/apache/camel/pull/32304) | [CAMEL-28779](https://issues.apache.org/jira/browse/CAMEL-28779) | A paused Kafka consumer resumes at the first record it did not process, so none are repeated or skipped | 4.25.0 |
+| [#32305](https://github.com/apache/camel/pull/32305) | [CAMEL-28774](https://issues.apache.org/jira/browse/CAMEL-28774) | A negative SQL `fetchSize` reaches the driver, so MySQL can stream rows one at a time | 4.25.0 |
 
 </details>
 
