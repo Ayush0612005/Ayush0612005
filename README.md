@@ -1,39 +1,23 @@
-<p align="center">
-  <img src="assets/header.svg" alt="Ayush Kulshreshtha. Java backend and distributed systems. Open to remote internships and jobs." width="100%">
-</p>
+# Ayush Kulshreshtha
 
-<p align="center">
+**Java backend and distributed systems. Contributor to Apache Camel, Apache Pulsar and Spring AI.**
+
+B.Tech CSE student at SRM Institute of Science and Technology (2025–2029), CGPA 9.1 / 10.<br>
+Open to remote internships and jobs.
+
+<p>
   <a href="https://www.linkedin.com/in/ayush-kulshreshtha-dev"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="34"></a>
   <a href="mailto:ayushkulshreshtha37@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="34"></a>
   <a href="https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+-user%3AAyush0612005&type=pullrequests"><img src="assets/btn-prs.svg" alt="28 merged pull requests" height="34"></a>
 </p>
 
-<p align="center">
-  <a href="#open-source">Open source</a> &nbsp;·&nbsp;
-  <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
-  <a href="#tech-stack">Tech stack</a> &nbsp;·&nbsp;
-  <a href="#recognition">Recognition</a>
-</p>
-
-B.Tech CSE student at SRM Institute of Science and Technology (2025–2029), CGPA 9.1 / 10.
-**Open to remote internships and jobs.**
+[Open source](#open-source) · [Projects](#featured-projects) · [Tech stack](#tech-stack) · [Recognition](#recognition)
 
 I build backend systems in Java and Spring Boot, and I care about what makes them hold up in production:
 tests against real infrastructure, measured results, cost control and observability.
 
-<table align="center">
-  <tr>
-    <td align="center" width="170"><b>28</b><br><sub>merged upstream PRs</sub></td>
-    <td align="center" width="170"><b>9</b><br><sub>upstream repositories</sub></td>
-    <td align="center" width="170"><b>PIP-503</b><br><sub>Apache Pulsar proposal</sub></td>
-    <td align="center" width="170"><b>1st place</b><br><sub>NitroStack Hackathon</sub></td>
-  </tr>
-</table>
-
 - **Upstream:** bug fixes, performance work and features in Apache Camel, Apache Pulsar, OpenTelemetry, Spring AI and Keycloak
 - **Own work:** a Raft-based replicated key-value store written from scratch, a RAG service for Java codebases, and a multi-tenant SaaS on Kafka
-
----
 
 ## Open source
 
@@ -93,8 +77,6 @@ approved by maintainers and in the vote. &nbsp;**In review:** [Eclipse Vert.x #6
 | [#161](https://github.com/apache/pulsar-connectors/pull/161) | Git ignores the SQLite files the JDBC tests leave behind |
 
 </details>
-
----
 
 ## Featured projects
 
@@ -172,8 +154,6 @@ college clubs, plus a public directory of the 75 clubs at SRM KTR. The live demo
 
 </details>
 
----
-
 ## Tech stack
 
 | Area | Tools |
@@ -185,8 +165,6 @@ college clubs, plus a public directory of the 75 clubs at SRM KTR. The live demo
 | **Data and messaging** | PostgreSQL · MySQL · MongoDB · Redis · Apache Kafka · Apache Pulsar |
 | **Testing and operations** | JUnit 5 · Mockito · Testcontainers · JMH · Docker · GitHub Actions · Prometheus · Grafana · AWS S3 / SES · Render · Vercel |
 
----
-
 ## Recognition
 
 - **1st place, NitroStack Hackathon**
@@ -194,12 +172,6 @@ college clubs, plus a public directory of the 75 clubs at SRM KTR. The live demo
 
 **Currently exploring:** system design · consensus and storage engines · evaluating RAG systems · AWS
 
----
+## Contact
 
-<p align="center">
-  <b>Open to remote internships and jobs.</b>
-</p>
-<p align="center">
-  <a href="https://www.linkedin.com/in/ayush-kulshreshtha-dev"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="34"></a>
-  <a href="mailto:ayushkulshreshtha37@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="34"></a>
-</p>
+Open to remote internships and jobs. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/ayush-kulshreshtha-dev) or [email](mailto:ayushkulshreshtha37@gmail.com).
