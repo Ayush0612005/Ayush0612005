@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.linkedin.com/in/ayush-kulshreshtha-dev"><img src="assets/header.svg" alt="Ayush Kulshreshtha. Java backend and distributed systems. Contributor to Apache Camel, Apache Pulsar and Spring AI." width="100%"></a>
+  <img src="assets/header.svg" alt="Ayush Kulshreshtha. Java backend and distributed systems. Open to remote internships and jobs." width="100%">
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 </p>
 
 B.Tech CSE student at SRM Institute of Science and Technology (2025–2029), CGPA 9.1 / 10.
-**Open to backend and distributed-systems internships for 2027.**
+**Open to remote internships and jobs.**
 
 I build backend systems in Java and Spring Boot, and I care about what makes them hold up in production:
 tests against real infrastructure, measured results, cost control and observability.
@@ -120,7 +120,7 @@ pull requests from GitHub webhooks and serves AI coding agents as an **MCP serve
 
 ### RaftKV: a replicated key-value store on Raft, from scratch
 
-<a href="https://github.com/Ayush0612005/raftkv"><img src="https://raw.githubusercontent.com/Ayush0612005/raftkv/main/docs/images/failover-demo.gif" alt="Terminal recording: a 3-node RaftKV cluster loses its leader to kill -9, elects a new one, still returns the data, and the restarted node catches up" width="100%"></a>
+<a href="https://github.com/Ayush0612005/raftkv#results"><img src="https://raw.githubusercontent.com/Ayush0612005/raftkv/main/docs/bench/throughput.svg" alt="RaftKV write throughput vs concurrent clients for 3-node and 5-node clusters" width="100%"></a>
 
 <p>
   <a href="https://github.com/Ayush0612005/raftkv"><img src="assets/btn-source.svg" alt="RaftKV source code" height="34"></a>
@@ -136,10 +136,6 @@ etcd and Kafka's KRaft solve internally. Every phase has a written design report
 - **Linearizable, exactly-once:** every operation goes through the log; a per-client dedup table (kept in snapshots) makes retries safe
 - **Tested against failure:** a simulated network that drops, delays, reorders and partitions messages and crashes nodes; a linearizability checker; CI kills and partitions a live Docker cluster
 - **Measured:** up to **16K writes/s** on 3 nodes with fsync, all on one laptop; group commit scales throughput ~40× from 1 to 128 clients
-
-<p align="center">
-  <a href="https://github.com/Ayush0612005/raftkv#results"><img src="https://raw.githubusercontent.com/Ayush0612005/raftkv/main/docs/bench/throughput.svg" alt="RaftKV write throughput vs concurrent clients for 3-node and 5-node clusters" width="80%"></a>
-</p>
 
 `Java 25` `gRPC` `Protocol Buffers` `Virtual threads` `Docker Compose` `JUnit 5` `JMH` `GitHub Actions`
 
@@ -162,18 +158,6 @@ college clubs, plus a public directory of the 75 clubs at SRM KTR. The live demo
 - **Tested for real:** 204 tests on PostgreSQL 18, Kafka and Redis via Testcontainers, on every push
 
 `Java 25` `Spring Boot 4` `PostgreSQL` `Kafka` `Redis` `WebSocket` `React 19` `TypeScript`
-
-### Kargan: coding agents with proof before approval
-
-<a href="https://ayush0612005.github.io/kargan-releases/"><img src="https://raw.githubusercontent.com/Ayush0612005/kargan-releases/main/shots/proof.png" alt="Kargan showing the proof for a finished job" width="100%"></a>
-
-<p>
-  <a href="https://ayush0612005.github.io/kargan-releases/"><img src="assets/btn-video.svg" alt="Watch the 1-minute Kargan demo" height="34"></a>
-  <a href="https://github.com/Ayush0612005/kargan-releases/releases/latest"><img src="assets/btn-download.svg" alt="Download Kargan for Windows" height="34"></a>
-</p>
-
-A free Windows app, now in beta. One agent writes the change in its own git worktree and another reviews it. You see
-the tests, a secret scan and a screenshot, and nothing lands until you approve.
 
 <details>
 <summary><b>Show earlier projects</b></summary>
@@ -213,7 +197,7 @@ the tests, a secret scan and a screenshot, and nothing lands until you approve.
 ---
 
 <p align="center">
-  <b>Open to backend and distributed-systems internships for 2027.</b>
+  <b>Open to remote internships and jobs.</b>
 </p>
 <p align="center">
   <a href="https://www.linkedin.com/in/ayush-kulshreshtha-dev"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="34"></a>
