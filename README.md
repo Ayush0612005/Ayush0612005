@@ -128,7 +128,7 @@ The live demo needs no sign-up.
 
 - **Tenant isolation in the database:** a PostgreSQL schema per club, with membership re-checked on every request
 - **Event-driven:** Kafka events published after commit, idempotent consumers, a dead-letter topic, WebSocket push
-- **Tested for real:** 204 tests on PostgreSQL 18, Kafka and Redis via Testcontainers, on every push
+- **Tested for real:** 205 tests on every push, 173 of them on PostgreSQL 18, Kafka and Redis via Testcontainers
 
 `Java 25` `Spring Boot 4` `PostgreSQL` `Kafka` `Redis` `WebSocket` `React 19` `TypeScript`
 
