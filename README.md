@@ -26,14 +26,14 @@ tests against real infrastructure, measured results, cost control and observabil
 
 ## Open source
 
-**[34 merged pull requests](https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+-user%3AAyush0612005&type=pullrequests)** in 9 repositories, 30 of them at the Apache Software Foundation.
+**[38 merged pull requests](https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+-user%3AAyush0612005&type=pullrequests)** in 10 repositories, 33 of them at the Apache Software Foundation.
 
 | Project | Merged | Bug&nbsp;fixes | Features | Performance | Improvements | Maintenance | Reviews |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Apache&nbsp;Camel | [22](https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+repo%3Aapache%2Fcamel&type=pullrequests) | 9 | 6 | 3 | 3 | 1 | 2 |
-| Apache&nbsp;Pulsar | [6](https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+repo%3Aapache%2Fpulsar+repo%3Aapache%2Fpulsar-connectors&type=pullrequests) | 1 | – | – | 1 | 4 | 1 |
-| Other&nbsp;projects | 6 | 2 | 2 | 2 | – | – | – |
-| **Total** | **34** | **12** | **8** | **5** | **4** | **5** | [**3**](https://github.com/search?q=reviewed-by%3AAyush0612005+-author%3AAyush0612005+-user%3AAyush0612005+is%3Apr&type=pullrequests) |
+| Apache&nbsp;Camel | [25](https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+repo%3Aapache%2Fcamel&type=pullrequests) | 11 | 6 | 3 | 3 | 2 | 2 |
+| Apache&nbsp;Pulsar | [6](https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+repo%3Aapache%2Fpulsar+repo%3Aapache%2Fpulsar-connectors&type=pullrequests) | 1 | – | – | 1 | 4 | 2 |
+| Other&nbsp;projects | 7 | 3 | 2 | 2 | – | – | – |
+| **Total** | **38** | **15** | **8** | **5** | **4** | **6** | [**4**](https://github.com/search?q=reviewed-by%3AAyush0612005+-author%3AAyush0612005+-user%3AAyush0612005+is%3Apr&type=pullrequests) |
 
 ### Top contributions
 
@@ -49,7 +49,7 @@ tests against real infrastructure, measured results, cost control and observabil
 | Apache SkyWalking | HttpClient 5 plugin keeps the caller's span active | Bug fix | [#832](https://github.com/apache/skywalking-java/pull/832) |
 | Keycloak | Fixed HTTP 500 on time-based policies | Bug fix | [#53517](https://github.com/keycloak/keycloak/pull/53517) |
 
-**Merged in:** [Apache Camel](https://github.com/apache/camel) · [Apache Pulsar](https://github.com/apache/pulsar) · [Apache SkyWalking](https://github.com/apache/skywalking-java) · [Apache ShardingSphere](https://github.com/apache/shardingsphere) · [Spring AI](https://github.com/spring-projects/spring-ai) · [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-java-instrumentation) · [Keycloak](https://github.com/keycloak/keycloak) · [Spring Lens](https://github.com/sdlc-pro/spring-lens)
+**Merged in:** [Apache Camel](https://github.com/apache/camel) · [Apache Pulsar](https://github.com/apache/pulsar) · [Apache SkyWalking](https://github.com/apache/skywalking-java) · [Apache ShardingSphere](https://github.com/apache/shardingsphere) · [Spring AI](https://github.com/spring-projects/spring-ai) · [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-java-instrumentation) · [Keycloak](https://github.com/keycloak/keycloak) · [Spring Lens](https://github.com/sdlc-pro/spring-lens) · [Yosys](https://github.com/YosysHQ/yosys)
 
 **Design proposal:** [PIP-503](https://github.com/apache/pulsar/pull/27647), topic-scoped subscription permissions for Apache Pulsar, now in the community vote
 
