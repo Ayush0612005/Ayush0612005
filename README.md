@@ -26,15 +26,15 @@ tests against real infrastructure, measured results, cost control and observabil
 
 ## Open source
 
-**[49 merged pull requests](https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+-user%3AAyush0612005&type=pullrequests)** in 12 repositories, 43 of them at the Apache Software Foundation.
+**[52 merged pull requests](https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+-user%3AAyush0612005+-repo%3AYushBytes%2FStartup+-repo%3Amicrosoft%2Fwinget-pkgs&type=pullrequests)** in 12 repositories, 46 of them at the Apache Software Foundation.
 
 | Project | Merged | Bug&nbsp;fixes | Features | Performance | Improvements | Maintenance | Reviews |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Apache&nbsp;Camel | [33](https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+repo%3Aapache%2Fcamel&type=pullrequests) | 17 | 6 | 3 | 5 | 2 | 4 |
+| Apache&nbsp;Camel | [36](https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+repo%3Aapache%2Fcamel&type=pullrequests) | 19 | 6 | 3 | 6 | 2 | 7 |
 | Camel Spring&nbsp;Boot, website | [2](https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+repo%3Aapache%2Fcamel-spring-boot+repo%3Aapache%2Fcamel-website&type=pullrequests) | 1 | – | – | – | 1 | – |
 | Apache&nbsp;Pulsar | [6](https://github.com/search?q=author%3AAyush0612005+is%3Apr+is%3Amerged+repo%3Aapache%2Fpulsar+repo%3Aapache%2Fpulsar-connectors&type=pullrequests) | 1 | – | – | 1 | 4 | 3 |
-| Other&nbsp;projects | 8 | 4 | 2 | 2 | – | – | – |
-| **Total** | **49** | **23** | **8** | **5** | **6** | **7** | [**7**](https://github.com/search?q=reviewed-by%3AAyush0612005+-author%3AAyush0612005+-user%3AAyush0612005+is%3Apr&type=pullrequests) |
+| Other&nbsp;projects | 8 | 4 | 2 | 2 | – | – | 2 |
+| **Total** | **52** | **25** | **8** | **5** | **7** | **7** | [**12**](https://github.com/search?q=reviewed-by%3AAyush0612005+-author%3AAyush0612005+-user%3AAyush0612005+-repo%3AYushBytes%2FStartup+is%3Apr&type=pullrequests) |
 
 ### Top contributions
 
